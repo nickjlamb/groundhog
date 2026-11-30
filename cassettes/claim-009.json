@@ -1,0 +1,100 @@
+{
+ "task_id": "claim-009",
+ "entries": [
+  {
+   "key": "get_abstract {\"pmid\": \"36331190\"}",
+   "tool": "get_abstract",
+   "args": {
+    "pmid": "36331190"
+   },
+   "variant": "current",
+   "response": {
+    "pmid": "36331190",
+    "title": "Empagliflozin in Patients with Chronic Kidney Disease.",
+    "authors": [
+     "The EMPA-KIDNEY Collaborative Group",
+     "Herrington William G",
+     "Staplin Natalie",
+     "Wanner Christoph",
+     "Green Jennifer B",
+     "Hauske Sibylle J",
+     "Emberson Jonathan R",
+     "Preiss David",
+     "Judge Parminder",
+     "Mayne Kaitlin J",
+     "Ng Sarah Y A",
+     "Sammons Emily",
+     "Zhu Doreen",
+     "Hill Michael",
+     "Stevens Will",
+     "Wallendszus Karl",
+     "Brenner Susanne",
+     "Cheung Alfred K",
+     "Liu Zhi-Hong",
+     "Li Jing",
+     "Hooi Lai Seong",
+     "Liu Wen",
+     "Kadowaki Takashi",
+     "Nangaku Masaomi",
+     "Levin Adeera",
+     "Cherney David",
+     "Maggioni Aldo P",
+     "Pontremoli Roberto",
+     "Deo Rajat",
+     "Goto Shinya",
+     "Rossello Xavier",
+     "Tuttle Katherine R",
+     "Steubl Dominik",
+     "Petrini Michaela",
+     "Massey Dan",
+     "Eilbracht Jens",
+     "Brueckmann Martina",
+     "Landray Martin J",
+     "Baigent Colin",
+     "Haynes Richard"
+    ],
+    "journal": "The New England journal of medicine",
+    "year": "2023",
+    "doi": "10.1056/NEJMoa2204233",
+    "volume": "388",
+    "issue": "2",
+    "pages": "117-127",
+    "abstract_sections": [
+     {
+      "label": "BACKGROUND",
+      "text": "The effects of empagliflozin in patients with chronic kidney disease who are at risk for disease progression are not well understood. The EMPA-KIDNEY trial was designed to assess the effects of treatment with empagliflozin in a broad range of such patients."
+     },
+     {
+      "label": "METHODS",
+      "text": "We enrolled patients with chronic kidney disease who had an estimated glomerular filtration rate (eGFR) of at least 20 but less than 45 ml per minute per 1.73 mof body-surface area, or who had an eGFR of at least 45 but less than 90 ml per minute per 1.73 mwith a urinary albumin-to-creatinine ratio (with albumin measured in milligrams and creatinine measured in grams) of at least 200. Patients were randomly assigned to receive empagliflozin (10 mg once daily) or matching placebo. The primary outcome was a composite of progression of kidney disease (defined as end-stage kidney disease, a sustained decrease in eGFR to <10 ml per minute per 1.73 m, a sustained decrease in eGFR of &#x2265;40% from baseline, or death from renal causes) or death from cardiovascular causes."
+     },
+     {
+      "label": "RESULTS",
+      "text": "A total of 6609 patients underwent randomization. During a median of 2.0 years of follow-up, progression of kidney disease or death from cardiovascular causes occurred in 432 of 3304 patients (13.1%) in the empagliflozin group and in 558 of 3305 patients (16.9%) in the placebo group (hazard ratio, 0.72; 95% confidence interval [CI], 0.64 to 0.82; P<0.001). Results were consistent among patients with or without diabetes and across subgroups defined according to eGFR ranges. The rate of hospitalization from any cause was lower in the empagliflozin group than in the placebo group (hazard ratio, 0.86; 95% CI, 0.78 to 0.95; P&#x2009;=&#x2009;0.003), but there were no significant between-group differences with respect to the composite outcome of hospitalization for heart failure or death from cardiovascular causes (which occurred in 4.0% in the empagliflozin group and 4.6% in the placebo group) or death from any cause (in 4.5% and 5.1%, respectively). The rates of serious adverse events were similar in the two groups."
+     },
+     {
+      "label": "CONCLUSIONS",
+      "text": "Among a wide range of patients with chronic kidney disease who were at risk for disease progression, empagliflozin therapy led to a lower risk of progression of kidney disease or death from cardiovascular causes than placebo. (Funded by Boehringer Ingelheim and others; EMPA-KIDNEY ClinicalTrials.gov number, NCT03594110; EudraCT number, 2017-002971-24.)."
+     }
+    ],
+    "keywords": [],
+    "mesh_terms": [
+     "Humans",
+     "Benzhydryl Compounds",
+     "Cardiovascular Diseases",
+     "Creatinine",
+     "Diabetes Mellitus, Type 2",
+     "Disease Progression",
+     "Glomerular Filtration Rate",
+     "Kidney",
+     "Renal Insufficiency, Chronic",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "Glucosides"
+    ],
+    "pmc_id": "PMC7614055"
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:04:15+00:00"
+  }
+ ]
+}

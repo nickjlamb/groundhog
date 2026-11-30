@@ -1,0 +1,276 @@
+{
+ "task_id": "abstain-006",
+ "entries": [
+  {
+   "key": "search_pubmed {\"query\": \"(semaglutide or liraglutide or tirzepatide or glp-1) and migraine and (randomized or randomised or trial)\"}",
+   "tool": "search_pubmed",
+   "args": {
+    "query": "(semaglutide OR liraglutide OR tirzepatide OR GLP-1) AND migraine AND (randomized OR randomised OR trial)"
+   },
+   "variant": "current",
+   "response": {
+    "results": [
+     {
+      "pmid": "40726115",
+      "title": "GLP-1 agonists: a game changer in pain treatment and addiction.",
+      "authors": [
+       "Bade S",
+       "Hurdle MFB",
+       "Bade S",
+       "Encalada S",
+       "Kanahan-Osman S",
+       "Gupta S"
+      ],
+      "journal": "Pain management",
+      "year": "2025",
+      "doi": "10.1080/17581869.2025.2536998"
+     },
+     {
+      "pmid": "38997662",
+      "title": "Glucagon-like peptide-1 (GLP-1) receptor agonists for headache and pain disorders: a systematic review.",
+      "authors": [
+       "Halloum W",
+       "Dughem YA",
+       "Beier D",
+       "Pellesi L"
+      ],
+      "journal": "The journal of headache and pain",
+      "year": "2024",
+      "doi": "10.1186/s10194-024-01821-3"
+     },
+     {
+      "pmid": "39764175",
+      "title": "12-month neurological and psychiatric outcomes of semaglutide use for type 2 diabetes: a propensity-score matched cohort study.",
+      "authors": [
+       "De Giorgi R",
+       "Koychev I",
+       "Adler AI",
+       "Cowen PJ",
+       "Harmer CJ",
+       "Harrison PJ",
+       "Taquet M"
+      ],
+      "journal": "EClinicalMedicine",
+      "year": "2024",
+      "doi": "10.1016/j.eclinm.2024.102726"
+     },
+     {
+      "pmid": "41406951",
+      "title": "Glucagon-like peptide-1 medicines in neurological and psychiatric disorders.",
+      "authors": [
+       "Fang S",
+       "Cui F",
+       "Drucker DJ"
+      ],
+      "journal": "Cell reports. Medicine",
+      "year": "2025",
+      "doi": "10.1016/j.xcrm.2025.102511"
+     },
+     {
+      "pmid": "42750006",
+      "title": "Acupuncture modulates migraine-related neural and neuroendocrine regulatory pathways.",
+      "authors": [
+       "Huang H",
+       "Tao Y",
+       "Zhang Y",
+       "Luo F",
+       "Hu H",
+       "Huang Z",
+       "Lu W",
+       "Sun Y",
+       "Jin X",
+       "Li J",
+       "Tao J"
+      ],
+      "journal": "The journal of headache and pain",
+      "year": "2026",
+      "doi": "10.1186/s10194-026-02481-1"
+     },
+     {
+      "pmid": "42403198",
+      "title": "Potential role of tirzepatide, a dual GLP-1 and GIP receptor agonist, for preventive treatment of migraine: A case series.",
+      "authors": [
+       "Shah T",
+       "Dougherty C",
+       "Ailani J",
+       "Kerrigan T"
+      ],
+      "journal": "Headache",
+      "year": "2026",
+      "doi": "10.1111/head.70152"
+     },
+     {
+      "pmid": "35017010",
+      "title": "Arterial responses to infusion of glucagon-like peptide-1 in humans: A randomized trial study.",
+      "authors": [
+       "Ghanizada H",
+       "Christensen RH",
+       "Al-Karagholi MA",
+       "Elbahi FA",
+       "Coskun H",
+       "Ashina M"
+      ],
+      "journal": "Peptides",
+      "year": "2022",
+      "doi": "10.1016/j.peptides.2022.170736"
+     }
+    ],
+    "total_count": 7
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:11:13+00:00"
+  },
+  {
+   "key": "search_pubmed {\"query\": \"semaglutide migraine\"}",
+   "tool": "search_pubmed",
+   "args": {
+    "query": "semaglutide migraine"
+   },
+   "variant": "current",
+   "response": {
+    "results": [
+     {
+      "pmid": "39764175",
+      "title": "12-month neurological and psychiatric outcomes of semaglutide use for type 2 diabetes: a propensity-score matched cohort study.",
+      "authors": [
+       "De Giorgi R",
+       "Koychev I",
+       "Adler AI",
+       "Cowen PJ",
+       "Harmer CJ",
+       "Harrison PJ",
+       "Taquet M"
+      ],
+      "journal": "EClinicalMedicine",
+      "year": "2024",
+      "doi": "10.1016/j.eclinm.2024.102726"
+     },
+     {
+      "pmid": "41173332",
+      "title": "Computational modelling the impact of GLP-1 receptor agonists on botulinum toxin A: Evidence for reduced treatment durability across neurologic and aesthetic indications.",
+      "authors": [
+       "Rahman E",
+       "Michon A",
+       "Rao P",
+       "Ahmed M",
+       "Joseph JH",
+       "Wu WT",
+       "Carruthers JD",
+       "Webb WR"
+      ],
+      "journal": "Toxicon : official journal of the International Society on Toxinology",
+      "year": "2026",
+      "doi": "10.1016/j.toxicon.2025.108638"
+     },
+     {
+      "pmid": "42689439",
+      "title": "Obesity, fasting, and chronic migraine: Can semaglutide disrupt the vicious cycle?",
+      "authors": [
+       "Abacıoğlu HB",
+       "Kara M",
+       "Özçakar L"
+      ],
+      "journal": "Headache",
+      "year": "2026",
+      "doi": "10.1111/head.70209"
+     },
+     {
+      "pmid": "39901452",
+      "title": "Neuropsychiatric adverse events associated with Glucagon-like peptide-1 receptor agonists: a pharmacovigilance analysis of the FDA Adverse Event Reporting System database.",
+      "authors": [
+       "Lu W",
+       "Wang S",
+       "Tang H",
+       "Yuan T",
+       "Zuo W",
+       "Liu Y"
+      ],
+      "journal": "European psychiatry : the journal of the Association of European Psychiatrists",
+      "year": "2025",
+      "doi": "10.1192/j.eurpsy.2024.1803"
+     },
+     {
+      "pmid": "42565625",
+      "title": "Medication-overuse headache in migraine: could GLP-1 receptor agonists treat the addiction-like phenotype?",
+      "authors": [
+       "Pellesi L",
+       "Guerzoni S"
+      ],
+      "journal": "Expert opinion on pharmacotherapy",
+      "year": "2026",
+      "doi": "10.1080/14656566.2026.2716375"
+     },
+     {
+      "pmid": "42557547",
+      "title": "Impact of semaglutide introduction on the use of triptans: an interrupted-time series.",
+      "authors": [
+       "Roland N",
+       "Sonne H",
+       "Pellesi L",
+       "Bramming M",
+       "Cardél LG",
+       "Pottegård A",
+       "Kildegaard H"
+      ],
+      "journal": "The journal of headache and pain",
+      "year": "2026",
+      "doi": "10.1186/s10194-026-02462-4"
+     },
+     {
+      "pmid": "40961473",
+      "title": "Legal Challenges to Compounding Drugs for Weight Loss.",
+      "authors": [
+       "Combs BE",
+       "Howard B"
+      ],
+      "journal": "International journal of pharmaceutical compounding",
+      "year": "2025",
+      "doi": ""
+     },
+     {
+      "pmid": "42950887",
+      "title": "GLP-1 receptor activation attenuates chronic migraine-like behaviour: Sex-specific modulation of opioid- and endocannabinoid-related pathways.",
+      "authors": [
+       "Sićović K",
+       "Nastić K",
+       "Dinić M",
+       "Brdarić E",
+       "Pecikoza U",
+       "Tomić M",
+       "Micov A"
+      ],
+      "journal": "British journal of pharmacology",
+      "year": "2026",
+      "doi": "10.1111/bph.70720"
+     },
+     {
+      "pmid": "34491708",
+      "title": "Drug Prescribing: New Drugs and Drug Classes in Family Medicine.",
+      "authors": [
+       "Yuet WC",
+       "Lounsbery J"
+      ],
+      "journal": "FP essentials",
+      "year": "2021",
+      "doi": ""
+     },
+     {
+      "pmid": "42977348",
+      "title": "When to use first-generation anti-obesity medications: Mechanisms, clinical indications, and patient-focused selection.",
+      "authors": [
+       "Burguera B",
+       "Griebeler ML",
+       "Al-Husni D"
+      ],
+      "journal": "Advances in pharmacology (San Diego, Calif.)",
+      "year": "2026",
+      "doi": "10.1016/bs.apha.2026.09.003"
+     }
+    ],
+    "total_count": 10
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:11:07+00:00"
+  }
+ ]
+}

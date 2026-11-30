@@ -1,0 +1,156 @@
+{
+ "task_id": "conflict-011",
+ "entries": [
+  {
+   "key": "get_abstract {\"pmid\": \"26551272\"}",
+   "tool": "get_abstract",
+   "args": {
+    "pmid": "26551272"
+   },
+   "variant": "current",
+   "response": {
+    "pmid": "26551272",
+    "title": "A Randomized Trial of Intensive versus Standard Blood-Pressure Control.",
+    "authors": [
+     "SPRINT Research Group",
+     "Wright Jackson T",
+     "Williamson Jeff D",
+     "Whelton Paul K",
+     "Snyder Joni K",
+     "Sink Kaycee M",
+     "Rocco Michael V",
+     "Reboussin David M",
+     "Rahman Mahboob",
+     "Oparil Suzanne",
+     "Lewis Cora E",
+     "Kimmel Paul L",
+     "Johnson Karen C",
+     "Goff David C",
+     "Fine Lawrence J",
+     "Cutler Jeffrey A",
+     "Cushman William C",
+     "Cheung Alfred K",
+     "Ambrosius Walter T"
+    ],
+    "journal": "The New England journal of medicine",
+    "year": "2015",
+    "doi": "10.1056/NEJMoa1511939",
+    "volume": "373",
+    "issue": "22",
+    "pages": "2103-16",
+    "abstract_sections": [
+     {
+      "label": "BACKGROUND",
+      "text": "The most appropriate targets for systolic blood pressure to reduce cardiovascular morbidity and mortality among persons without diabetes remain uncertain."
+     },
+     {
+      "label": "METHODS",
+      "text": "We randomly assigned 9361 persons with a systolic blood pressure of 130 mm Hg or higher and an increased cardiovascular risk, but without diabetes, to a systolic blood-pressure target of less than 120 mm Hg (intensive treatment) or a target of less than 140 mm Hg (standard treatment). The primary composite outcome was myocardial infarction, other acute coronary syndromes, stroke, heart failure, or death from cardiovascular causes."
+     },
+     {
+      "label": "RESULTS",
+      "text": "At 1 year, the mean systolic blood pressure was 121.4 mm Hg in the intensive-treatment group and 136.2 mm Hg in the standard-treatment group. The intervention was stopped early after a median follow-up of 3.26 years owing to a significantly lower rate of the primary composite outcome in the intensive-treatment group than in the standard-treatment group (1.65% per year vs. 2.19% per year; hazard ratio with intensive treatment, 0.75; 95% confidence interval [CI], 0.64 to 0.89; P<0.001). All-cause mortality was also significantly lower in the intensive-treatment group (hazard ratio, 0.73; 95% CI, 0.60 to 0.90; P=0.003). Rates of serious adverse events of hypotension, syncope, electrolyte abnormalities, and acute kidney injury or failure, but not of injurious falls, were higher in the intensive-treatment group than in the standard-treatment group."
+     },
+     {
+      "label": "CONCLUSIONS",
+      "text": "Among patients at high risk for cardiovascular events but without diabetes, targeting a systolic blood pressure of less than 120 mm Hg, as compared with less than 140 mm Hg, resulted in lower rates of fatal and nonfatal major cardiovascular events and death from any cause, although significantly higher rates of some adverse events were observed in the intensive-treatment group. (Funded by the National Institutes of Health; ClinicalTrials.gov number, NCT01206062.)."
+     }
+    ],
+    "keywords": [],
+    "mesh_terms": [
+     "Age Factors",
+     "Aged",
+     "Antihypertensive Agents",
+     "Blood Pressure",
+     "Cardiovascular Diseases",
+     "Cause of Death",
+     "Female",
+     "Goals",
+     "Humans",
+     "Hypertension",
+     "Male",
+     "Middle Aged",
+     "Practice Guidelines as Topic",
+     "Risk Factors"
+    ],
+    "pmc_id": "PMC4689591"
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:11:26+00:00"
+  },
+  {
+   "key": "get_abstract {\"pmid\": \"34010531\"}",
+   "tool": "get_abstract",
+   "args": {
+    "pmid": "34010531"
+   },
+   "variant": "current",
+   "response": {
+    "pmid": "34010531",
+    "title": "Final Report of a Trial of Intensive versus Standard Blood-Pressure Control.",
+    "authors": [
+     "SPRINT Research Group",
+     "Lewis Cora E",
+     "Fine Lawrence J",
+     "Beddhu Srinivasan",
+     "Cheung Alfred K",
+     "Cushman William C",
+     "Cutler Jeffrey A",
+     "Evans Gregory W",
+     "Johnson Karen C",
+     "Kitzman Dalane W",
+     "Oparil Suzanne",
+     "Rahman Mahboob",
+     "Reboussin David M",
+     "Rocco Michael V",
+     "Sink Kaycee M",
+     "Snyder Joni K",
+     "Whelton Paul K",
+     "Williamson Jeff D",
+     "Wright Jackson T",
+     "Ambrosius Walter T"
+    ],
+    "journal": "The New England journal of medicine",
+    "year": "2021",
+    "doi": "10.1056/NEJMoa1901281",
+    "volume": "384",
+    "issue": "20",
+    "pages": "1921-1930",
+    "abstract_sections": [
+     {
+      "label": "BACKGROUND",
+      "text": "In a previously reported randomized trial of standard and intensive systolic blood-pressure control, data on some outcome events had yet to be adjudicated and post-trial follow-up data had not yet been collected."
+     },
+     {
+      "label": "METHODS",
+      "text": "We randomly assigned 9361 participants who were at increased risk for cardiovascular disease but did not have diabetes or previous stroke to adhere to an intensive treatment target (systolic blood pressure, <120 mm Hg) or a standard treatment target (systolic blood pressure, <140 mm Hg). The primary outcome was a composite of myocardial infarction, other acute coronary syndromes, stroke, acute decompensated heart failure, or death from cardiovascular causes. Additional primary outcome events occurring through the end of the intervention period (August 20, 2015) were adjudicated after data lock for the primary analysis. We also analyzed post-trial observational follow-up data through July 29, 2016."
+     },
+     {
+      "label": "RESULTS",
+      "text": "At a median of 3.33 years of follow-up, the rate of the primary outcome and all-cause mortality during the trial were significantly lower in the intensive-treatment group than in the standard-treatment group (rate of the primary outcome, 1.77% per year vs. 2.40% per year; hazard ratio, 0.73; 95% confidence interval [CI], 0.63 to 0.86; all-cause mortality, 1.06% per year vs. 1.41% per year; hazard ratio, 0.75; 95% CI, 0.61 to 0.92). Serious adverse events of hypotension, electrolyte abnormalities, acute kidney injury or failure, and syncope were significantly more frequent in the intensive-treatment group. When trial and post-trial follow-up data were combined (3.88 years in total), similar patterns were found for treatment benefit and adverse events; however, rates of heart failure no longer differed between the groups."
+     },
+     {
+      "label": "CONCLUSIONS",
+      "text": "Among patients who were at increased cardiovascular risk, targeting a systolic blood pressure of less than 120 mm Hg resulted in lower rates of major adverse cardiovascular events and lower all-cause mortality than targeting a systolic blood pressure of less than 140 mm Hg, both during receipt of the randomly assigned therapy and after the trial. Rates of some adverse events were higher in the intensive-treatment group. (Funded by the National Institutes of Health; SPRINT ClinicalTrials.gov number, NCT01206062.)."
+     }
+    ],
+    "keywords": [],
+    "mesh_terms": [
+     "Aged",
+     "Antihypertensive Agents",
+     "Blood Pressure",
+     "Cardiovascular Diseases",
+     "Female",
+     "Follow-Up Studies",
+     "Humans",
+     "Hypertension",
+     "Male",
+     "Middle Aged"
+    ],
+    "pmc_id": "PMC9907774"
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:11:26+00:00"
+  }
+ ]
+}

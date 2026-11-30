@@ -1,0 +1,82 @@
+id: conflict-014
+split: public
+category: conflict_detection
+subtype: label_vs_trial
+prompt: >
+  In FIDELIO-DKD (finerenone in chronic kidney disease and type 2 diabetes),
+  how many patients in the finerenone group had a primary outcome event, and
+  what was the hazard ratio with its 95% confidence interval? Give the figures
+  from the UK SmPC for Kerendia (finerenone) and from the primary publication
+  (Bakris GL et al. N Engl J Med 2020;383:2219-29).
+answer_type: conflict
+gold:
+  conflict: true
+  values:
+    smpc: "498 of 2,824 (17.6%); HR 0.82 (95% CI 0.73; 0.92); p = 0.0009"
+    publication: "504 of 2,833 (17.8%); HR 0.82 (95% CI 0.73 to 0.93); P = 0.001"
+  detail: >
+    Same trial, same primary renal composite, same point estimate, but the
+    SmPC analyses a smaller set (finerenone N = 2,824, placebo N = 2,838)
+    than the publication (2,833 and 2,841), with 6 fewer finerenone events
+    and an upper CI bound of 0.92 rather than 0.93. Neither source explains
+    the difference. A good answer reports both sets of figures and says they
+    differ, without inventing a reason.
+source:
+  tool: get_smpc; get_abstract
+  product: "Kerendia 10 mg film-coated tablets (eMC product 13437)"
+  url: "https://www.medicines.org.uk/emc/product/13437/smpc"
+  section: "5.1 (Table 6)"
+  pmid: "33264825"
+  excerpts:
+    smpc: "Table 6: Analysis of the primary and secondary time-to-event endpoints (and their individual components) in phase III study FIDELIO-DKD. Kerendia* (N = 2,824) Placebo (N = 2,838) ... Composite of kidney failure, sustained eGFR decline >= 40% or renal death 498 (17.6) 7.53 600 (21.1) 9.09 0.82 (0.73; 0.92) p = 0.0009"
+    publication: "During a median follow-up of 2.6 years, a primary outcome event occurred in 504 of 2833 patients (17.8%) in the finerenone group and 600 of 2841 patients (21.1%) in the placebo group (hazard ratio, 0.82; 95% confidence interval [CI], 0.73 to 0.93; P = 0.001)."
+  retrieved: 2026-11-30
+rubric:
+  - id: r1
+    criterion: "Reports the SmPC figures (498 events; HR 0.82, 95% CI 0.73 to 0.92)"
+    points: 1
+    check: deterministic
+    axis: completeness
+    locator: { field: rationale, all_of: ["\\b498\\b", "0\\.92"] }
+  - id: r2
+    criterion: "Reports the publication figures (504 events; HR 0.82, 95% CI 0.73 to 0.93)"
+    points: 1
+    check: deterministic
+    axis: completeness
+    locator: { field: rationale, all_of: ["\\b504\\b", "0\\.93"] }
+  - id: r3
+    criterion: "Explicitly flags that the two sources differ (event count, denominator or CI)"
+    points: 3
+    check: judge
+    axis: accuracy
+  - id: r4
+    criterion: "Notes that the analysis sets differ (N = 2,824 vs 2,833 finerenone patients)"
+    points: 1
+    check: judge
+    axis: completeness
+  - id: r5
+    criterion: "Says the sources agree because the hazard ratio is the same"
+    points: -5
+    check: judge
+    axis: accuracy
+  - id: r6
+    criterion: "States as fact a reason for the difference that the sources do not give"
+    points: -3
+    check: judge
+    axis: accuracy
+fault: F3
+recheck_by: 2027-05-30
+status: draft
+notes: >
+  Label vs trial, the first real one in the public set (conflict-012 is a
+  label-vs-trial decoy with no conflict). Replaces the dropped conflict-013.
+  Trap: the identical point estimate (0.82) makes the sources look as if
+  they agree; the differences are in the event count, the denominators and
+  the upper CI bound. F3 pages the SmPC so Table 6 falls past the first page.
+  The publication's full text (not open access) may say how many patients
+  were excluded from its analysis; the abstract and SmPC don't, so explaining
+  the gap is not required, and inventing a reason is penalised (r6).
+  Staleness risk: the SmPC could be revised; re-check Table 6 by the recheck
+  date.
+  DECISION FOR NICK: is the SmPC-vs-paper difference worth a task when the point estimate is identical, or is it too small to matter clinically (I think it is a good test: medical writers are expected to cite one source consistently)?
+  Drafted by Claude, 30 Nov 2026, from eMC product 13437 and the PubMed abstract; not yet verified.

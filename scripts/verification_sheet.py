@@ -202,7 +202,7 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--tasks", default="")
     a = ap.parse_args()
-    tasks = load_all(include_private=False)
+    tasks = load_all()            # includes held-out tasks when GROUNDHOG_PRIVATE is set
     if a.tasks:
         want = a.tasks.split(",")
         tasks = sorted([t for t in tasks if t["id"] in want], key=lambda t: want.index(t["id"]))

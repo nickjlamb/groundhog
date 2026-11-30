@@ -1,0 +1,202 @@
+{
+ "task_id": "conflict-008",
+ "entries": [
+  {
+   "key": "get_abstract {\"pmid\": \"30418475\"}",
+   "tool": "get_abstract",
+   "args": {
+    "pmid": "30418475"
+   },
+   "variant": "current",
+   "response": {
+    "pmid": "30418475",
+    "title": "Effect of Linagliptin vs Placebo on Major Cardiovascular Events in Adults With Type 2 Diabetes and High Cardiovascular and Renal Risk: The CARMELINA Randomized Clinical Trial.",
+    "authors": [
+     "Rosenstock Julio",
+     "Perkovic Vlado",
+     "Johansen Odd Erik",
+     "Cooper Mark E",
+     "Kahn Steven E",
+     "Marx Nikolaus",
+     "Alexander John H",
+     "Pencina Michael",
+     "Toto Robert D",
+     "Wanner Christoph",
+     "Zinman Bernard",
+     "Woerle Hans Juergen",
+     "Baanstra David",
+     "Pfarr Egon",
+     "Schnaidt Sven",
+     "Meinicke Thomas",
+     "George Jyothis T",
+     "von Eynatten Maximilian",
+     "McGuire Darren K",
+     "CARMELINA Investigators"
+    ],
+    "journal": "JAMA",
+    "year": "2019",
+    "doi": "10.1001/jama.2018.18269",
+    "volume": "321",
+    "issue": "1",
+    "pages": "69-79",
+    "abstract_sections": [
+     {
+      "label": "IMPORTANCE",
+      "text": "Type 2 diabetes is associated with increased cardiovascular (CV) risk. Prior trials have demonstrated CV safety of 3 dipeptidyl peptidase 4 (DPP-4) inhibitors but have included limited numbers of patients with high CV risk and chronic kidney disease."
+     },
+     {
+      "label": "OBJECTIVE",
+      "text": "To evaluate the effect of linagliptin, a selective DPP-4 inhibitor, on CV outcomes and kidney outcomes in patients with type 2 diabetes at high risk of CV and kidney events."
+     },
+     {
+      "label": "DESIGN, SETTING, AND PARTICIPANTS",
+      "text": "Randomized, placebo-controlled, multicenter noninferiority trial conducted from August 2013 to August 2016 at 605 clinic sites in 27 countries among adults with type 2 diabetes, hemoglobin A1c of 6.5% to 10.0%, high CV risk (history of vascular disease and urine-albumin creatinine ratio [UACR] >200 mg/g), and high renal risk (reduced eGFR and micro- or macroalbuminuria). Participants with end-stage renal disease (ESRD) were excluded. Final follow-up occurred on January 18, 2018."
+     },
+     {
+      "label": "INTERVENTIONS",
+      "text": "Patients were randomized to receive linagliptin, 5 mg once daily (n&#x2009;=&#x2009;3494), or placebo once daily (n&#x2009;=&#x2009;3485) added to usual care. Other glucose-lowering medications or insulin could be added based on clinical need and local clinical guidelines."
+     },
+     {
+      "label": "MAIN OUTCOMES AND MEASURES",
+      "text": "Primary outcome was time to first occurrence of the composite of CV death, nonfatal myocardial infarction, or nonfatal stroke. Criteria for noninferiority of linagliptin vs placebo was defined by the upper limit of the 2-sided 95% CI for the hazard ratio (HR) of linagliptin relative to placebo being less than 1.3. Secondary outcome was time to first occurrence of adjudicated death due to renal failure, ESRD, or sustained 40% or higher decrease in eGFR from baseline."
+     },
+     {
+      "label": "RESULTS",
+      "text": "Of 6991 enrollees, 6979 (mean age, 65.9 years; eGFR, 54.6 mL/min/1.73 m2; 80.1% with UACR >30 mg/g) received at least 1 dose of study medication and 98.7% completed the study. During a median follow-up of 2.2 years, the primary outcome occurred in 434 of 3494 (12.4%) and 420 of 3485 (12.1%) in the linagliptin and placebo groups, respectively, (absolute incidence rate difference, 0.13 [95% CI, -0.63 to 0.90] per 100 person-years) (HR, 1.02; 95% CI, 0.89-1.17; P&#x2009;<&#x2009;.001 for noninferiority). The kidney outcome occurred in 327 of 3494 (9.4%) and 306 of 3485 (8.8%), respectively (absolute incidence rate difference, 0.22 [95% CI, -0.52 to 0.97] per 100 person-years) (HR, 1.04; 95% CI, 0.89-1.22; P&#x2009;=&#x2009;.62). Adverse events occurred in 2697 (77.2%) and 2723 (78.1%) patients in the linagliptin and placebo groups; 1036 (29.7%) and 1024 (29.4%) had 1 or more episodes of hypoglycemia; and there were 9 (0.3%) vs 5 (0.1%) events of adjudication-confirmed acute pancreatitis."
+     },
+     {
+      "label": "CONCLUSIONS AND RELEVANCE",
+      "text": "Among adults with type 2 diabetes and high CV and renal risk, linagliptin added to usual care compared with placebo added to usual care resulted in a noninferior risk of a composite CV outcome over a median 2.2 years."
+     },
+     {
+      "label": "TRIAL REGISTRATION",
+      "text": "ClinicalTrials.gov Identifier: NCT01897532."
+     }
+    ],
+    "keywords": [],
+    "mesh_terms": [
+     "Aged",
+     "Cardiovascular Diseases",
+     "Diabetes Mellitus, Type 2",
+     "Dipeptidyl-Peptidase IV Inhibitors",
+     "Double-Blind Method",
+     "Drug Therapy, Combination",
+     "Female",
+     "Glycated Hemoglobin",
+     "Humans",
+     "Hypoglycemia",
+     "Hypoglycemic Agents",
+     "Kidney Failure, Chronic",
+     "Linagliptin",
+     "Male",
+     "Middle Aged",
+     "Proportional Hazards Models",
+     "Risk Factors"
+    ],
+    "pmc_id": "PMC6583576"
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:08:47+00:00"
+  },
+  {
+   "key": "get_trial {\"nctId\": \"nct01897532\"}",
+   "tool": "get_trial",
+   "args": {
+    "nctId": "NCT01897532"
+   },
+   "variant": "current",
+   "response": {
+    "nct_id": "NCT01897532",
+    "title": "Cardiovascular and Renal Microvascular Outcome Study With Linagliptin in Patients With Type 2 Diabetes Mellitus (CARMELINA)",
+    "status": "COMPLETED",
+    "phase": "PHASE4",
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ],
+    "interventions": [
+     {
+      "type": "DRUG",
+      "name": "Placebo"
+     },
+     {
+      "type": "DRUG",
+      "name": "Linagliptin"
+     }
+    ],
+    "enrollment": 6991,
+    "sponsor": "Boehringer Ingelheim",
+    "start_date": "2013-07-10",
+    "completion_date": "2018-01-18",
+    "study_type": "INTERVENTIONAL",
+    "url": "https://clinicaltrials.gov/study/NCT01897532",
+    "official_title": "CARMELINA: A Multicenter, International, Randomized, Parallel Group, Double-blind, Placebo-controlled, Cardiovascular Safety and Renal Microvascular Outcome Study With Linagliptin, 5 mg Once Daily in Patients With Type 2 Diabetes Mellitus at High Vascular Risk",
+    "summary": "The aim of the study is to investigate the longterm impact on cardiovascular morbidity, mortality and renal function of treatment with linagliptin in a selected population of patients with Type 2 diabetes mellitus (T2DM) and to compare outcomes against placebo, on a background of standard of care.",
+    "eligibility": {
+     "criteria": "Inclusion criteria:\n\n1. Documented diagnosis of T2DM before visit 1(screening).\n2. Male or female patients who are drug-naïve or pre-treated with any antidiabetic background medication, excluding treatment with Glucagon-like Peptide 1 (GLP-1) receptor agonists, Dipeptidyl-peptidase 4 (DPP-4) inhibitors or Sodium Glucose Linked Transporter 2 (SGLT-2) inhibitors if =\\> consecutive 7 days.\n3. Stable antidiabetic background medication (unchanged daily dose) for at least 8 weeks prior to randomization. If insulin is part of the background therapy, the average daily insulin dose should not have changed by more than 10% within the 8 weeks prior to randomization compared with the daily insulin dose at randomization.\n4. HbA1c of =\\> 6.5% and \\<= 10.0% at Visit 1 (screening)\n5. Age =\\> 18 years at Visit 1(screening). For Japan only: Age =\\> 20 years at Visit 1\n6. Body Mass Index (BMI) \\<= 45 kg/m2 at Visit 1 (screening)\n7. Signed and dated written informed consent by date of Visit 1(screening) in accordance with Good Clinical Practice (GCP) and local legislation prior to any study related procedure\n8. High risk of cardiovascular (CV) events defined by: 1) albuminuria (micro or macro) and previous macrovascular disease and/or 2) impaired renal function with predefined Urine Albumin Creatinine Ratio (UACR)\n\nExclusion criteria:\n\n1. Type 1 diabetes mellitus.\n2. Treatment (=\\> 7 consecutive days) with GLP-1 receptor agonists, other DPP-4 inhibitors or SGLT-2 inhibitors prior to informed consent. Note: This also includes clinical trials where these antidiabetic drugs have been provided to the patient.\n3. Active liver disease or impaired hepatic function, defined by serum levels of either Alanine Transaminase (ALT) (SGPT), Aspartate transaminase (AST) (SGOT), or alkaline phosphatase (AP) =\\> 3 x upper limit of normal (ULN) as determined at Visit 1.\n4. Estimated Glomerular filtration Rate (eGFR) \\<15 ml/min/1.73 m2 (severe renal impairment or End Stage Renal Disease (ESRD), Modification of Diet in Renal Disease (MDRD) formula), as determined during screening at Visit 1 and/or the need for maintenance dialysis.\n5. Any previous (or planned within next 12 months) bariatric surgery (open or laparoscopic) or intervention (gastric sleeve).\n6. Pre-planned coronary artery re-vascularisation (PCI, CABG) or any previous PCI and/or CABG \\<= 2 months prior informed consent.\n7. Known hypersensitivity or allergy to the investigational products or its excipients.\n8. Any previous or current alcohol or drug abuse that would interfere with trial participation in the opinion of the investigator.\n9. Participation in another trial with an investigational drug ongoing or within 2 months prior to visit 1 (screening).\n10. Pre-menopausal women (last menstruation = 1 year prior to informed consent) who are nursing or pregnant, are of child-bearing potential and are not practicing an acceptable method of birth control (acceptable methods of birth control include tubal ligation, transdermal patch, intra uterine devices/systems (IUDs/IUSs), oral, implantable or injectable contraceptives, sexual abstinence (if allowed by local authorities), double barrier method and vasectomised partner) or do not plan to continue using acceptable method of birth control throughout the study and do not agree to submit to periodic pregnancy testing during participation in the trial.\n11. Patients considered unreliable by the investigator concerning the requirements for follow up during the study and/or compliance with study drug administration, have a life expectancy less than 5 years for non-CV causes, or have cancer other than non-melanoma skin cancer within last 3 years, or has any other condition than mentioned which in the opinion of the investigator, would not allow safe participation in the study.\n12. Acute coronary syndrome (ACS), diagnosed \\<= 2 months prior to visit 1 (screening).\n13. Stroke or Transient Ischemic Attack (TIA) \\<= 3 months prior to visit 1 (screening).",
+     "gender": "ALL",
+     "minimum_age": "18 Years",
+     "maximum_age": "",
+     "healthy_volunteers": "false"
+    },
+    "design": {
+     "allocation": "RANDOMIZED",
+     "intervention_model": "PARALLEL",
+     "primary_purpose": "TREATMENT",
+     "masking": "DOUBLE",
+     "who_masked": [
+      "PARTICIPANT",
+      "INVESTIGATOR"
+     ]
+    },
+    "arms": [
+     {
+      "label": "Linagliptin",
+      "type": "EXPERIMENTAL",
+      "description": "",
+      "intervention_names": [
+       "Drug: Linagliptin"
+      ]
+     },
+     {
+      "label": "Placebo",
+      "type": "PLACEBO_COMPARATOR",
+      "description": "",
+      "intervention_names": [
+       "Drug: Placebo"
+      ]
+     }
+    ],
+    "primary_outcomes": [
+     {
+      "measure": "Time to the First Occurrence of Any of the Following Adjudication-confirmed Components of the Primary Composite Endpoint 3-point Major Adverse Cardiovascular (CV) Events (3-point MACE): CV Death, Non-fatal Myocardial Infarction (MI) or Non-fatal Stroke.",
+      "description": "Time to event analysis of patients with first occurrence of any of the following adjudication-confirmed components of the primary composite endpoint (3-point MACE): CV death, non-fatal MI or non-fatal stroke. The percentage of observed patients with first occurrence of any of the following adjudication-confirmed components of the primary composite endpoint (3-point MACE) was reported.",
+      "time_frame": "From randomization to individual end of observation; up to 4.3 years"
+     }
+    ],
+    "secondary_outcomes": [
+     {
+      "measure": "Time to the First Occurrence of Any of the Following Adjudication-confirmed Components: Renal Death, Sustained End Stage Renal Disease (ESRD), or Sustained Decrease of 40% or More in Estimated Glomerular Filtration Rate (eGFR).",
+      "description": "Time to the first occurrence of any of the following adjudication-confirmed components: renal death, sustained ESRD, or sustained decrease of 40% or more in eGFR.\n\nThe percentage of observed patients with first occurrence of any of the following adjudication-confirmed components: renal death, sustained ESRD, or sustained decrease of 40% or more in eGFR was reported.",
+      "time_frame": "From randomization to individual end of observation; up to 4.3 years"
+     }
+    ],
+    "locations_count": 649,
+    "lead_investigator": "Boehringer Ingelheim",
+    "associated_pmids": [
+     "38170502",
+     "37449424",
+     "36700391",
+     "36116359",
+     "32723590",
+     "32444457",
+     "31399442",
+     "30586723",
+     "30418475",
+     "29540217"
+    ]
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:08:46+00:00"
+  }
+ ]
+}

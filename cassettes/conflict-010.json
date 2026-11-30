@@ -1,0 +1,234 @@
+{
+ "task_id": "conflict-010",
+ "entries": [
+  {
+   "key": "get_abstract {\"pmid\": \"25773268\"}",
+   "tool": "get_abstract",
+   "args": {
+    "pmid": "25773268"
+   },
+   "variant": "current",
+   "response": {
+    "pmid": "25773268",
+    "title": "Long-term use of ticagrelor in patients with prior myocardial infarction.",
+    "authors": [
+     "Bonaca Marc P",
+     "Bhatt Deepak L",
+     "Cohen Marc",
+     "Steg Philippe Gabriel",
+     "Storey Robert F",
+     "Jensen Eva C",
+     "Magnani Giulia",
+     "Bansilal Sameer",
+     "Fish M Polly",
+     "Im Kyungah",
+     "Bengtsson Olof",
+     "Oude Ophuis Ton",
+     "Budaj Andrzej",
+     "Theroux Pierre",
+     "Ruda Mikhail",
+     "Hamm Christian",
+     "Goto Shinya",
+     "Spinar Jindrich",
+     "Nicolau Jos&#xe9; Carlos",
+     "Kiss Robert G",
+     "Murphy Sabina A",
+     "Wiviott Stephen D",
+     "Held Peter",
+     "Braunwald Eugene",
+     "Sabatine Marc S",
+     "PEGASUS-TIMI 54 Steering Committee and Investigators"
+    ],
+    "journal": "The New England journal of medicine",
+    "year": "2015",
+    "doi": "10.1056/NEJMoa1500857",
+    "volume": "372",
+    "issue": "19",
+    "pages": "1791-800",
+    "abstract_sections": [
+     {
+      "label": "BACKGROUND",
+      "text": "The potential benefit of dual antiplatelet therapy beyond 1 year after a myocardial infarction has not been established. We investigated the efficacy and safety of ticagrelor, a P2Y12 receptor antagonist with established efficacy after an acute coronary syndrome, in this context."
+     },
+     {
+      "label": "METHODS",
+      "text": "We randomly assigned, in a double-blind 1:1:1 fashion, 21,162 patients who had had a myocardial infarction 1 to 3 years earlier to ticagrelor at a dose of 90 mg twice daily, ticagrelor at a dose of 60 mg twice daily, or placebo. All the patients were to receive low-dose aspirin and were followed for a median of 33 months. The primary efficacy end point was the composite of cardiovascular death, myocardial infarction, or stroke. The primary safety end point was Thrombolysis in Myocardial Infarction (TIMI) major bleeding."
+     },
+     {
+      "label": "RESULTS",
+      "text": "The two ticagrelor doses each reduced, as compared with placebo, the rate of the primary efficacy end point, with Kaplan-Meier rates at 3 years of 7.85% in the group that received 90 mg of ticagrelor twice daily, 7.77% in the group that received 60 mg of ticagrelor twice daily, and 9.04% in the placebo group (hazard ratio for 90 mg of ticagrelor vs. placebo, 0.85; 95% confidence interval [CI], 0.75 to 0.96; P=0.008; hazard ratio for 60 mg of ticagrelor vs. placebo, 0.84; 95% CI, 0.74 to 0.95; P=0.004). Rates of TIMI major bleeding were higher with ticagrelor (2.60% with 90 mg and 2.30% with 60 mg) than with placebo (1.06%) (P<0.001 for each dose vs. placebo); the rates of intracranial hemorrhage or fatal bleeding in the three groups were 0.63%, 0.71%, and 0.60%, respectively."
+     },
+     {
+      "label": "CONCLUSIONS",
+      "text": "In patients with a myocardial infarction more than 1 year previously, treatment with ticagrelor significantly reduced the risk of cardiovascular death, myocardial infarction, or stroke and increased the risk of major bleeding. (Funded by AstraZeneca; PEGASUS-TIMI 54 ClinicalTrials.gov number, NCT01225562.)."
+     }
+    ],
+    "keywords": [],
+    "mesh_terms": [
+     "Adenosine",
+     "Aged",
+     "Aspirin",
+     "Cardiovascular Diseases",
+     "Double-Blind Method",
+     "Drug Administration Schedule",
+     "Drug Therapy, Combination",
+     "Female",
+     "Hemorrhage",
+     "Humans",
+     "Intracranial Hemorrhages",
+     "Kaplan-Meier Estimate",
+     "Male",
+     "Middle Aged",
+     "Myocardial Infarction",
+     "Platelet Aggregation Inhibitors",
+     "Purinergic P2Y Receptor Antagonists",
+     "Risk",
+     "Secondary Prevention",
+     "Ticagrelor"
+    ],
+    "pmc_id": ""
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:08:49+00:00"
+  },
+  {
+   "key": "get_trial {\"nctId\": \"nct01225562\"}",
+   "tool": "get_trial",
+   "args": {
+    "nctId": "NCT01225562"
+   },
+   "variant": "current",
+   "response": {
+    "nct_id": "NCT01225562",
+    "title": "Prevention of Cardiovascular Events (eg, Death From Heart or Vascular Disease, Heart Attack, or Stroke) in Patients With Prior Heart Attack Using Ticagrelor Compared to Placebo on a Background of Aspirin",
+    "status": "COMPLETED",
+    "phase": "PHASE3",
+    "conditions": [
+     "Myocardial Infarction",
+     "Cardiovascular Death",
+     "Atherothrombosis",
+     "Stroke"
+    ],
+    "interventions": [
+     {
+      "type": "DRUG",
+      "name": "Ticagrelor 90 mg"
+     },
+     {
+      "type": "DRUG",
+      "name": "Ticagrelor 60 mg"
+     },
+     {
+      "type": "DRUG",
+      "name": "Ticagrelor Placebo"
+     }
+    ],
+    "enrollment": 21379,
+    "sponsor": "AstraZeneca",
+    "start_date": "2010-10",
+    "completion_date": "2014-12",
+    "study_type": "INTERVENTIONAL",
+    "url": "https://clinicaltrials.gov/study/NCT01225562",
+    "official_title": "A Randomized, Double-Blind, Placebo Controlled, Parallel Group, Multinational Trial, to Assess the Prevention of Thrombotic Events With Ticagrelor Compared to Placebo on a Background of Acetyl Salicylic Acid (ASA) Therapy in Patients With History of Myocardial Infarction",
+    "summary": "This study is being carried out to see if a new drug called ticagrelor given twice daily in addition to the ASA therapy decreases the frequency of cardiovascular events (e.g., death from heart disease, heart attack, or stroke).",
+    "eligibility": {
+     "criteria": "Inclusion Criteria:\n\n* Person who had a heart attack within 1 - 3 years ago and at least one additional risk factor: Age ≥ 65 years old, Diabetes requiring medication, Documented history of 2nd prior MI (\\>1 year ago). Angiographic evidence of multivessel CAD, and / or Chronic, non-end stage renal dysfunction.\n* Females of child-bearing potential must have a negative pregnancy test at enrollment\n* Persons who are currently taking aspirin between 75 and 150 mg once daily\n\nExclusion Criteria:\n\n* Persons who are being treated with agents inhibiting blood clotting if the agent cannot be stopped at study start\n* Persons who have planned coronary, cerebrovascular, or peripheral arterial Revascularization (invasive surgery) at study start\n* Persons with known bleeding disorders\n* Persons who need chronic oral anticoagulant therapy or chronic low-molecular-weight heparin\n* Persons with a history of ischemic stroke\n* Persons with a history of intracranial bleeding at any time, a tumor or blood vessel abnormality in the brain and/or spinal cord at any time, a history of surgery involving the brain or spinal cord within the last 5 years, or a history of bleeding from the gastrointestinal tract (eg, esophagus, stomach, colon, rectum) within the last 6 months or a major surgery within the last 30 days.\n* Persons considered to be at risk of bradycardic events unless already treated with a permanent pacemaker\n* Persons who have had open heart surgery within the past 5 years, unless the person had a heart attack after the surgery\n* Persons with known severe liver disease\n* Persons with kidney failure requiring dialysis\n* Persons with life expectancy \\< 1 year",
+     "gender": "ALL",
+     "minimum_age": "50 Years",
+     "maximum_age": "130 Years",
+     "healthy_volunteers": "false"
+    },
+    "design": {
+     "allocation": "RANDOMIZED",
+     "intervention_model": "PARALLEL",
+     "primary_purpose": "PREVENTION",
+     "masking": "QUADRUPLE",
+     "who_masked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    },
+    "arms": [
+     {
+      "label": "1",
+      "type": "EXPERIMENTAL",
+      "description": "Oral Treatment",
+      "intervention_names": [
+       "Drug: Ticagrelor 90 mg"
+      ]
+     },
+     {
+      "label": "2",
+      "type": "EXPERIMENTAL",
+      "description": "Oral Treatment",
+      "intervention_names": [
+       "Drug: Ticagrelor 60 mg"
+      ]
+     },
+     {
+      "label": "3",
+      "type": "PLACEBO_COMPARATOR",
+      "description": "Oral Treatment",
+      "intervention_names": [
+       "Drug: Ticagrelor Placebo"
+      ]
+     }
+    ],
+    "primary_outcomes": [
+     {
+      "measure": "Kaplan-Meier Estimate of the Percentage of Patients Who Experienced Cardiovascular Death (CV Death), Myocardial Infarction (MI) or Stroke Within 3 Years From Randomization",
+      "description": "Participants with CV death, MI or Stroke. If no event, censoring occurs at the earliest of the efficacy cut-off date 14 Sep 2014, withdrawal of consent, non-CV death or at the last time point of complete clinical event assessment. Events were adjudicated by a blinded endpoint committee. The Kaplan-Meier estimate reports the percentage of patients who experienced CV Death, MI or stroke within 3 years from randomization",
+      "time_frame": "Randomization up to 47 months"
+     },
+     {
+      "measure": "Kaplan-Meier Estimate of the Percentage of Patients Who Experienced a TIMI Major Bleeding Within 3 Years From First Dose of Study Drug Units: Percentage of Patients",
+      "description": "A Thrombolysis in Myocardial Infarction (TIMI) study group major bleeding is defined as any fatal bleeding (leading directly to death within 7 days), any intrcranial bleeding or any clinically overt signs of haemorrhage associated with a drop in Haemoglobin of \\>= 5g/dL. Events were adjudicated by a clinical events committee. Censoring ocurrs at 7 days following last dose of study drug. The Kaplan-Meier estimate reports the percentage of patients who experienced a TIMI Major bleeding within 3 years from first dose of study drug",
+      "time_frame": "First dosing up to 48 months"
+     }
+    ],
+    "secondary_outcomes": [
+     {
+      "measure": "Kaplan-Meier Estimate of the Percentage of Patients Who Experienced Cardiovascular Death (CV Death) Within 3 Years From Randomization",
+      "description": "Participants with CV death. If no event, censoring occurs at the earliest of the efficacy cut-off date 14 Sep 2014, withdrawal of consent, non-CV death or at the last time point of complete clinical event assessment. Events were adjudicated by a blinded endpoint committee. The Kaplan-Meier estimate reports the percentage of patients who experienced CV Death within 3 years from randomization",
+      "time_frame": "Randomization up to 47 months"
+     },
+     {
+      "measure": "Kaplan-Meier Estimate of the Percentage of Patients Who Died From Any Cause Within 3 Years From Randomization",
+      "description": "Participants with death from any cause. If no event, censoring occurs at the earliest of the efficacy cut-off date 14 Sep 2014, withdrawal of consent or the last time point the particapant was known to be alive. Events were adjudicated by a blinded endpoint committee. The Kaplan-Meier estimate reports the percentage of patients who died from any cause within 3 years from randomization",
+      "time_frame": "Randomization up to 47 months"
+     }
+    ],
+    "locations_count": 826,
+    "lead_investigator": "Eugene Braunwald, MD",
+    "associated_pmids": [
+     "25773268",
+     "36367709",
+     "35224730",
+     "34423649",
+     "33559485",
+     "32410485",
+     "32366163",
+     "31811715",
+     "31218354",
+     "30571502",
+     "29406853",
+     "29084737",
+     "28882235",
+     "28750695",
+     "28300867",
+     "27576775",
+     "27438319",
+     "27160944",
+     "27046162",
+     "27046160",
+     "26491109",
+     "24655690"
+    ]
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:08:49+00:00"
+  }
+ ]
+}

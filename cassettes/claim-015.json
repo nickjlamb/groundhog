@@ -1,0 +1,104 @@
+{
+ "task_id": "claim-015",
+ "entries": [
+  {
+   "key": "get_abstract {\"pmid\": \"34449189\"}",
+   "tool": "get_abstract",
+   "args": {
+    "pmid": "34449189"
+   },
+   "variant": "current",
+   "response": {
+    "pmid": "34449189",
+    "title": "Empagliflozin in Heart Failure with a Preserved Ejection Fraction.",
+    "authors": [
+     "Anker Stefan D",
+     "Butler Javed",
+     "Filippatos Gerasimos",
+     "Ferreira Jo&#xe3;o P",
+     "Bocchi Edimar",
+     "B&#xf6;hm Michael",
+     "Brunner-La Rocca Hans-Peter",
+     "Choi Dong-Ju",
+     "Chopra Vijay",
+     "Chuquiure-Valenzuela Eduardo",
+     "Giannetti Nadia",
+     "Gomez-Mesa Juan Esteban",
+     "Janssens Stefan",
+     "Januzzi James L",
+     "Gonzalez-Juanatey Jose R",
+     "Merkely Bela",
+     "Nicholls Stephen J",
+     "Perrone Sergio V",
+     "Pi&#xf1;a Ileana L",
+     "Ponikowski Piotr",
+     "Senni Michele",
+     "Sim David",
+     "Spinar Jindrich",
+     "Squire Iain",
+     "Taddei Stefano",
+     "Tsutsui Hiroyuki",
+     "Verma Subodh",
+     "Vinereanu Dragos",
+     "Zhang Jian",
+     "Carson Peter",
+     "Lam Carolyn Su Ping",
+     "Marx Nikolaus",
+     "Zeller Cordula",
+     "Sattar Naveed",
+     "Jamal Waheed",
+     "Schnaidt Sven",
+     "Schnee Janet M",
+     "Brueckmann Martina",
+     "Pocock Stuart J",
+     "Zannad Faiez",
+     "Packer Milton",
+     "EMPEROR-Preserved Trial Investigators"
+    ],
+    "journal": "The New England journal of medicine",
+    "year": "2021",
+    "doi": "10.1056/NEJMoa2107038",
+    "volume": "385",
+    "issue": "16",
+    "pages": "1451-1461",
+    "abstract_sections": [
+     {
+      "label": "BACKGROUND",
+      "text": "Sodium-glucose cotransporter 2 inhibitors reduce the risk of hospitalization for heart failure in patients with heart failure and a reduced ejection fraction, but their effects in patients with heart failure and a preserved ejection fraction are uncertain."
+     },
+     {
+      "label": "METHODS",
+      "text": "In this double-blind trial, we randomly assigned 5988 patients with class II-IV heart failure and an ejection fraction of more than 40% to receive empagliflozin (10 mg once daily) or placebo, in addition to usual therapy. The primary outcome was a composite of cardiovascular death or hospitalization for heart failure."
+     },
+     {
+      "label": "RESULTS",
+      "text": "Over a median of 26.2 months, a primary outcome event occurred in 415 of 2997 patients (13.8%) in the empagliflozin group and in 511 of 2991 patients (17.1%) in the placebo group (hazard ratio, 0.79; 95% confidence interval [CI], 0.69 to 0.90; P<0.001). This effect was mainly related to a lower risk of hospitalization for heart failure in the empagliflozin group. The effects of empagliflozin appeared consistent in patients with or without diabetes. The total number of hospitalizations for heart failure was lower in the empagliflozin group than in the placebo group (407 with empagliflozin and 541 with placebo; hazard ratio, 0.73; 95% CI, 0.61 to 0.88; P<0.001). Uncomplicated genital and urinary tract infections and hypotension were reported more frequently with empagliflozin."
+     },
+     {
+      "label": "CONCLUSIONS",
+      "text": "Empagliflozin reduced the combined risk of cardiovascular death or hospitalization for heart failure in patients with heart failure and a preserved ejection fraction, regardless of the presence or absence of diabetes. (Funded by Boehringer Ingelheim and Eli Lilly; EMPEROR-Preserved ClinicalTrials.gov number, NCT03057951)."
+     }
+    ],
+    "keywords": [],
+    "mesh_terms": [
+     "Adult",
+     "Benzhydryl Compounds",
+     "Cardiovascular Diseases",
+     "Chronic Disease",
+     "Double-Blind Method",
+     "Female",
+     "Glucosides",
+     "Heart Failure",
+     "Hospitalization",
+     "Humans",
+     "Male",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "Stroke Volume"
+    ],
+    "pmc_id": ""
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:04:17+00:00"
+  }
+ ]
+}

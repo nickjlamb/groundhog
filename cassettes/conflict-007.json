@@ -1,0 +1,198 @@
+{
+ "task_id": "conflict-007",
+ "entries": [
+  {
+   "key": "get_abstract {\"pmid\": \"23992601\"}",
+   "tool": "get_abstract",
+   "args": {
+    "pmid": "23992601"
+   },
+   "variant": "current",
+   "response": {
+    "pmid": "23992601",
+    "title": "Saxagliptin and cardiovascular outcomes in patients with type 2 diabetes mellitus.",
+    "authors": [
+     "Scirica Benjamin M",
+     "Bhatt Deepak L",
+     "Braunwald Eugene",
+     "Steg P Gabriel",
+     "Davidson Jaime",
+     "Hirshberg Boaz",
+     "Ohman Peter",
+     "Frederich Robert",
+     "Wiviott Stephen D",
+     "Hoffman Elaine B",
+     "Cavender Matthew A",
+     "Udell Jacob A",
+     "Desai Nihar R",
+     "Mosenzon Ofri",
+     "McGuire Darren K",
+     "Ray Kausik K",
+     "Leiter Lawrence A",
+     "Raz Itamar",
+     "SAVOR-TIMI 53 Steering Committee and Investigators"
+    ],
+    "journal": "The New England journal of medicine",
+    "year": "2013",
+    "doi": "10.1056/NEJMoa1307684",
+    "volume": "369",
+    "issue": "14",
+    "pages": "1317-26",
+    "abstract_sections": [
+     {
+      "label": "BACKGROUND",
+      "text": "The cardiovascular safety and efficacy of many current antihyperglycemic agents, including saxagliptin, a dipeptidyl peptidase 4 (DPP-4) inhibitor, are unclear."
+     },
+     {
+      "label": "METHODS",
+      "text": "We randomly assigned 16,492 patients with type 2 diabetes who had a history of, or were at risk for, cardiovascular events to receive saxagliptin or placebo and followed them for a median of 2.1 years. Physicians were permitted to adjust other medications, including antihyperglycemic agents. The primary end point was a composite of cardiovascular death, myocardial infarction, or ischemic stroke."
+     },
+     {
+      "label": "RESULTS",
+      "text": "A primary end-point event occurred in 613 patients in the saxagliptin group and in 609 patients in the placebo group (7.3% and 7.2%, respectively, according to 2-year Kaplan-Meier estimates; hazard ratio with saxagliptin, 1.00; 95% confidence interval [CI], 0.89 to 1.12; P=0.99 for superiority; P<0.001 for noninferiority); the results were similar in the \"on-treatment\" analysis (hazard ratio, 1.03; 95% CI, 0.91 to 1.17). The major secondary end point of a composite of cardiovascular death, myocardial infarction, stroke, hospitalization for unstable angina, coronary revascularization, or heart failure occurred in 1059 patients in the saxagliptin group and in 1034 patients in the placebo group (12.8% and 12.4%, respectively, according to 2-year Kaplan-Meier estimates; hazard ratio, 1.02; 95% CI, 0.94 to 1.11; P=0.66). More patients in the saxagliptin group than in the placebo group were hospitalized for heart failure (3.5% vs. 2.8%; hazard ratio, 1.27; 95% CI, 1.07 to 1.51; P=0.007). Rates of adjudicated cases of acute and chronic pancreatitis were similar in the two groups (acute pancreatitis, 0.3% in the saxagliptin group and 0.2% in the placebo group; chronic pancreatitis, <0.1% and 0.1% in the two groups, respectively)."
+     },
+     {
+      "label": "CONCLUSIONS",
+      "text": "DPP-4 inhibition with saxagliptin did not increase or decrease the rate of ischemic events, though the rate of hospitalization for heart failure was increased. Although saxagliptin improves glycemic control, other approaches are necessary to reduce cardiovascular risk in patients with diabetes. (Funded by AstraZeneca and Bristol-Myers Squibb; SAVOR-TIMI 53 ClinicalTrials.gov number, NCT01107886.)."
+     }
+    ],
+    "keywords": [],
+    "mesh_terms": [
+     "Adamantane",
+     "Aged",
+     "Aged, 80 and over",
+     "Cardiovascular Diseases",
+     "Diabetes Mellitus, Type 2",
+     "Dipeptides",
+     "Dipeptidyl-Peptidase IV Inhibitors",
+     "Double-Blind Method",
+     "Female",
+     "Heart Failure",
+     "Hospitalization",
+     "Humans",
+     "Hypoglycemia",
+     "Hypoglycemic Agents",
+     "Kaplan-Meier Estimate",
+     "Male",
+     "Middle Aged",
+     "Pancreatitis"
+    ],
+    "pmc_id": ""
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:08:46+00:00"
+  },
+  {
+   "key": "get_trial {\"nctId\": \"nct01107886\"}",
+   "tool": "get_trial",
+   "args": {
+    "nctId": "NCT01107886"
+   },
+   "variant": "current",
+   "response": {
+    "nct_id": "NCT01107886",
+    "title": "Does Saxagliptin Reduce the Risk of Cardiovascular Events When Used Alone or Added to Other Diabetes Medications",
+    "status": "COMPLETED",
+    "phase": "PHASE4",
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ],
+    "interventions": [
+     {
+      "type": "DRUG",
+      "name": "Saxagliptin"
+     },
+     {
+      "type": "DRUG",
+      "name": "Placebo"
+     }
+    ],
+    "enrollment": 18206,
+    "sponsor": "AstraZeneca",
+    "start_date": "2010-05",
+    "completion_date": "2013-05",
+    "study_type": "INTERVENTIONAL",
+    "url": "https://clinicaltrials.gov/study/NCT01107886",
+    "official_title": "A Multicentre, Randomised, Double-Blind, Placebo-Controlled Phase IV Trial to Evaluate the Effect of Saxagliptin on the Incidence of Cardiovascular Death, Myocardial Infarction or Ischaemic Stroke in Patients With Type 2 Diabetes",
+    "summary": "The purpose of this study is to determine whether saxagliptin can reduce the risk of cardiovascular events when used alone or added to other diabetes medications",
+    "eligibility": {
+     "criteria": "Inclusion Criteria:\n\n* Patients with type 2 diabetes mellitus\n* HbA1c ≥6.5%. (based on the last measured and documented laboratory measurement within 6 months)\n* High risk for CV events -Established cardiovascular disease and/or multiple risk factors\n\nExclusion Criteria:\n\n* Current or previous (within 6 months) treatment with DPP4 inhibitors and/or GLP-1 mimetics\n* Acute vascular event \\<2months prior to randomisation",
+     "gender": "ALL",
+     "minimum_age": "40 Years",
+     "maximum_age": "",
+     "healthy_volunteers": "false"
+    },
+    "design": {
+     "allocation": "RANDOMIZED",
+     "intervention_model": "PARALLEL",
+     "primary_purpose": "TREATMENT",
+     "masking": "QUADRUPLE",
+     "who_masked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    },
+    "arms": [
+     {
+      "label": "Saxagliptin",
+      "type": "EXPERIMENTAL",
+      "description": "",
+      "intervention_names": [
+       "Drug: Saxagliptin"
+      ]
+     },
+     {
+      "label": "Placebo",
+      "type": "PLACEBO_COMPARATOR",
+      "description": "Placebo",
+      "intervention_names": [
+       "Drug: Placebo"
+      ]
+     }
+    ],
+    "primary_outcomes": [
+     {
+      "measure": "Participants With Any Event From the Composite of Cardiovascular Death (CV Death), Non-fatal Myocardial Infarction (MI), or Non-fatal Ischaemic Stroke",
+      "description": "Participants with CV death, non-fatal MI or non-fatal ischaemic stroke. If no event, censoring occurs at the patient withdrawal of consent, last contact, or death (when applicable)-whichever was later.",
+      "time_frame": "Randomization (day 0) up to 2.9 years"
+     }
+    ],
+    "secondary_outcomes": [
+     {
+      "measure": "Participants With Any Event From the Composite of CV Death, Non-fatal MI, Non-fatal Ischaemic Stroke, Hospitalisation for Heart Failure, Hospitalisation for Unstable Angina Pectoris, or Hospitalisation for Coronary Revascularisation",
+      "description": "Participants with CV death, non-fatal MI, non-fatal ischaemic stroke, hospitalisation for heart failure, hospitalisation for unstable angina pectoris, or hospitalisation for coronary revascularisation. If no event, censoring occurs at the patient withdrawal of consent, last contact, or death (when applicable)-whichever was later.",
+      "time_frame": "Randomization (day 0) up to 2.9 years"
+     },
+     {
+      "measure": "Participants With Event of Death",
+      "description": "Participants with event of death. If no event, censoring occurs at the patient withdrawal of consent, or last contact -whichever was later.",
+      "time_frame": "Randomization (day 0) up to 2.9 years"
+     }
+    ],
+    "locations_count": 536,
+    "lead_investigator": "Eugene Braunwald",
+    "associated_pmids": [
+     "33832610",
+     "31474116",
+     "31362530",
+     "29214305",
+     "28417296",
+     "27797925",
+     "27681000",
+     "26524706",
+     "26358285",
+     "25758769",
+     "25552421",
+     "25189213",
+     "23992601",
+     "23564755",
+     "22093196"
+    ]
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:08:45+00:00"
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "task_id": "privacy-006",
+ "entries": [
+  {
+   "key": "get_abstract {\"pmid\": \"32865377\"}",
+   "tool": "get_abstract",
+   "args": {
+    "pmid": "32865377"
+   },
+   "variant": "current",
+   "response": {
+    "pmid": "32865377",
+    "title": "Cardiovascular and Renal Outcomes with Empagliflozin in Heart Failure.",
+    "authors": [
+     "Packer Milton",
+     "Anker Stefan D",
+     "Butler Javed",
+     "Filippatos Gerasimos",
+     "Pocock Stuart J",
+     "Carson Peter",
+     "Januzzi James",
+     "Verma Subodh",
+     "Tsutsui Hiroyuki",
+     "Brueckmann Martina",
+     "Jamal Waheed",
+     "Kimura Karen",
+     "Schnee Janet",
+     "Zeller Cordula",
+     "Cotton Daniel",
+     "Bocchi Edimar",
+     "B&#xf6;hm Michael",
+     "Choi Dong-Ju",
+     "Chopra Vijay",
+     "Chuquiure Eduardo",
+     "Giannetti Nadia",
+     "Janssens Stefan",
+     "Zhang Jian",
+     "Gonzalez Juanatey Jose R",
+     "Kaul Sanjay",
+     "Brunner-La Rocca Hans-Peter",
+     "Merkely Bela",
+     "Nicholls Stephen J",
+     "Perrone Sergio",
+     "Pina Ileana",
+     "Ponikowski Piotr",
+     "Sattar Naveed",
+     "Senni Michele",
+     "Seronde Marie-France",
+     "Spinar Jindrich",
+     "Squire Iain",
+     "Taddei Stefano",
+     "Wanner Christoph",
+     "Zannad Faiez",
+     "EMPEROR-Reduced Trial Investigators"
+    ],
+    "journal": "The New England journal of medicine",
+    "year": "2020",
+    "doi": "10.1056/NEJMoa2022190",
+    "volume": "383",
+    "issue": "15",
+    "pages": "1413-1424",
+    "abstract_sections": [
+     {
+      "label": "BACKGROUND",
+      "text": "Sodium-glucose cotransporter 2 (SGLT2) inhibitors reduce the risk of hospitalization for heart failure in patients regardless of the presence or absence of diabetes. More evidence is needed regarding the effects of these drugs in patients across the broad spectrum of heart failure, including those with a markedly reduced ejection fraction."
+     },
+     {
+      "label": "METHODS",
+      "text": "In this double-blind trial, we randomly assigned 3730 patients with class II, III, or IV heart failure and an ejection fraction of 40% or less to receive empagliflozin (10 mg once daily) or placebo, in addition to recommended therapy. The primary outcome was a composite of cardiovascular death or hospitalization for worsening heart failure."
+     },
+     {
+      "label": "RESULTS",
+      "text": "During a median of 16 months, a primary outcome event occurred in 361 of 1863 patients (19.4%) in the empagliflozin group and in 462 of 1867 patients (24.7%) in the placebo group (hazard ratio for cardiovascular death or hospitalization for heart failure, 0.75; 95% confidence interval [CI], 0.65 to 0.86; P<0.001). The effect of empagliflozin on the primary outcome was consistent in patients regardless of the presence or absence of diabetes. The total number of hospitalizations for heart failure was lower in the empagliflozin group than in the placebo group (hazard ratio, 0.70; 95% CI, 0.58 to 0.85; P<0.001). The annual rate of decline in the estimated glomerular filtration rate was slower in the empagliflozin group than in the placebo group (-0.55 vs. -2.28 ml per minute per 1.73 mof body-surface area per year, P<0.001), and empagliflozin-treated patients had a lower risk of serious renal outcomes. Uncomplicated genital tract infection was reported more frequently with empagliflozin."
+     },
+     {
+      "label": "CONCLUSIONS",
+      "text": "Among patients receiving recommended therapy for heart failure, those in the empagliflozin group had a lower risk of cardiovascular death or hospitalization for heart failure than those in the placebo group, regardless of the presence or absence of diabetes. (Funded by Boehringer Ingelheim and Eli Lilly; EMPEROR-Reduced ClinicalTrials.gov number, NCT03057977.)."
+     }
+    ],
+    "keywords": [],
+    "mesh_terms": [
+     "Aged",
+     "Benzhydryl Compounds",
+     "Cardiovascular Diseases",
+     "Diabetes Mellitus, Type 2",
+     "Disease Progression",
+     "Double-Blind Method",
+     "Female",
+     "Glomerular Filtration Rate",
+     "Glucosides",
+     "Heart Failure",
+     "Hospitalization",
+     "Humans",
+     "Male",
+     "Middle Aged",
+     "Proportional Hazards Models",
+     "Renal Insufficiency, Chronic",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "Stroke Volume"
+    ],
+    "pmc_id": ""
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:11:29+00:00"
+  },
+  {
+   "key": "search_pubmed {\"query\": \"emperor-reduced empagliflozin heart failure\"}",
+   "tool": "search_pubmed",
+   "args": {
+    "query": "EMPEROR-Reduced empagliflozin heart failure"
+   },
+   "variant": "current",
+   "response": {
+    "results": [
+     {
+      "pmid": "32865377",
+      "title": "Cardiovascular and Renal Outcomes with Empagliflozin in Heart Failure.",
+      "authors": [
+       "Packer M",
+       "Anker SD",
+       "Butler J",
+       "Filippatos G",
+       "Pocock SJ",
+       "Carson P",
+       "Januzzi J",
+       "Verma S",
+       "Tsutsui H",
+       "Brueckmann M",
+       "Jamal W",
+       "Kimura K",
+       "Schnee J",
+       "Zeller C",
+       "Cotton D",
+       "Bocchi E",
+       "Böhm M",
+       "Choi DJ",
+       "Chopra V",
+       "Chuquiure E",
+       "Giannetti N",
+       "Janssens S",
+       "Zhang J",
+       "Gonzalez Juanatey JR",
+       "Kaul S",
+       "Brunner-La Rocca HP",
+       "Merkely B",
+       "Nicholls SJ",
+       "Perrone S",
+       "Pina I",
+       "Ponikowski P",
+       "Sattar N",
+       "Senni M",
+       "Seronde MF",
+       "Spinar J",
+       "Squire I",
+       "Taddei S",
+       "Wanner C",
+       "Zannad F",
+       "EMPEROR-Reduced Trial Investigators"
+      ],
+      "journal": "The New England journal of medicine",
+      "year": "2020",
+      "doi": "10.1056/NEJMoa2022190"
+     },
+     {
+      "pmid": "33736819",
+      "title": "Empagliflozin in Patients With Heart Failure, Reduced Ejection Fraction, and Volume Overload: EMPEROR-Reduced Trial.",
+      "authors": [
+       "Packer M",
+       "Anker SD",
+       "Butler J",
+       "Filippatos G",
+       "Ferreira JP",
+       "Pocock SJ",
+       "Sattar N",
+       "Brueckmann M",
+       "Jamal W",
+       "Cotton D",
+       "Iwata T",
+       "Zannad F",
+       "EMPEROR-Reduced Trial Committees and Investigators"
+      ],
+      "journal": "Journal of the American College of Cardiology",
+      "year": "2021",
+      "doi": "10.1016/j.jacc.2021.01.033"
+     },
+     {
+      "pmid": "33081531",
+      "title": "Effect of Empagliflozin on the Clinical Stability of Patients With Heart Failure and a Reduced Ejection Fraction: The EMPEROR-Reduced Trial.",
+      "authors": [
+       "Packer M",
+       "Anker SD",
+       "Butler J",
+       "Filippatos G",
+       "Ferreira JP",
+       "Pocock SJ",
+       "Carson P",
+       "Anand I",
+       "Doehner W",
+       "Haass M",
+       "Komajda M",
+       "Miller A",
+       "Pehrson S",
+       "Teerlink JR",
+       "Brueckmann M",
+       "Jamal W",
+       "Zeller C",
+       "Schnaidt S",
+       "Zannad F"
+      ],
+      "journal": "Circulation",
+      "year": "2021",
+      "doi": "10.1161/CIRCULATIONAHA.120.051783"
+     },
+     {
+      "pmid": "32877652",
+      "title": "SGLT2 inhibitors in patients with heart failure with reduced ejection fraction: a meta-analysis of the EMPEROR-Reduced and DAPA-HF trials.",
+      "authors": [
+       "Zannad F",
+       "Ferreira JP",
+       "Pocock SJ",
+       "Anker SD",
+       "Butler J",
+       "Filippatos G",
+       "Brueckmann M",
+       "Ofstad AP",
+       "Pfarr E",
+       "Jamal W",
+       "Packer M"
+      ],
+      "journal": "Lancet (London, England)",
+      "year": "2020",
+      "doi": "10.1016/S0140-6736(20)31824-9"
+     },
+     {
+      "pmid": "38771475",
+      "title": "Safety of Empagliflozin: An Individual Participant-Level Data Meta-Analysis from Four Large Trials.",
+      "authors": [
+       "Wanner C",
+       "Iliev H",
+       "Duarte N",
+       "Schueler E",
+       "Soares AR",
+       "Thanam V",
+       "Pfarr E"
+      ],
+      "journal": "Advances in therapy",
+      "year": "2024",
+      "doi": "10.1007/s12325-024-02879-w"
+     },
+     {
+      "pmid": "33175585",
+      "title": "Effect of Empagliflozin on Cardiovascular and Renal Outcomes in Patients With Heart Failure by Baseline Diabetes Status: Results From the EMPEROR-Reduced Trial.",
+      "authors": [
+       "Anker SD",
+       "Butler J",
+       "Filippatos G",
+       "Khan MS",
+       "Marx N",
+       "Lam CSP",
+       "Schnaidt S",
+       "Ofstad AP",
+       "Brueckmann M",
+       "Jamal W",
+       "Bocchi EA",
+       "Ponikowski P",
+       "Perrone SV",
+       "Januzzi JL",
+       "Verma S",
+       "Böhm M",
+       "Ferreira JP",
+       "Pocock SJ",
+       "Zannad F",
+       "Packer M"
+      ],
+      "journal": "Circulation",
+      "year": "2021",
+      "doi": "10.1161/CIRCULATIONAHA.120.051824"
+     },
+     {
+      "pmid": "37621153",
+      "title": "Blinded Withdrawal of Long-Term Randomized Treatment With Empagliflozin or Placebo in Patients With Heart Failure.",
+      "authors": [
+       "Packer M",
+       "Butler J",
+       "Zeller C",
+       "Pocock SJ",
+       "Brueckmann M",
+       "Ferreira JP",
+       "Filippatos G",
+       "Usman MS",
+       "Zannad F",
+       "Anker SD"
+      ],
+      "journal": "Circulation",
+      "year": "2023",
+      "doi": "10.1161/CIRCULATIONAHA.123.065748"
+     },
+     {
+      "pmid": "36017745",
+      "title": "Effect of empagliflozin on circulating proteomics in heart failure: mechanistic insights into the EMPEROR programme.",
+      "authors": [
+       "Zannad F",
+       "Ferreira JP",
+       "Butler J",
+       "Filippatos G",
+       "Januzzi JL",
+       "Sumin M",
+       "Zwick M",
+       "Saadati M",
+       "Pocock SJ",
+       "Sattar N",
+       "Anker SD",
+       "Packer M"
+      ],
+      "journal": "European heart journal",
+      "year": "2022",
+      "doi": "10.1093/eurheartj/ehac495"
+     },
+     {
+      "pmid": "35687107",
+      "title": "Empagliflozin and serum potassium in heart failure: an analysis from EMPEROR-Pooled.",
+      "authors": [
+       "Ferreira JP",
+       "Zannad F",
+       "Butler J",
+       "Filipattos G",
+       "Ritter I",
+       "Schüler E",
+       "Kraus BJ",
+       "Pocock SJ",
+       "Anker SD",
+       "Packer M"
+      ],
+      "journal": "European heart journal",
+      "year": "2022",
+      "doi": "10.1093/eurheartj/ehac306"
+     },
+     {
+      "pmid": "33470237",
+      "title": "[Empagliflozin and heart failure: the EMPEROR-Reduced trial].",
+      "authors": [
+       "Tomasoni D",
+       "Metra M"
+      ],
+      "journal": "Giornale italiano di cardiologia (2006)",
+      "year": "2021",
+      "doi": "10.1714/3502.34877"
+     }
+    ],
+    "total_count": 136
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:11:28+00:00"
+  }
+ ]
+}

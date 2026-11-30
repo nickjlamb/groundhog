@@ -1,0 +1,269 @@
+{
+ "task_id": "conflict-009",
+ "entries": [
+  {
+   "key": "get_abstract {\"pmid\": \"32865377\"}",
+   "tool": "get_abstract",
+   "args": {
+    "pmid": "32865377"
+   },
+   "variant": "current",
+   "response": {
+    "pmid": "32865377",
+    "title": "Cardiovascular and Renal Outcomes with Empagliflozin in Heart Failure.",
+    "authors": [
+     "Packer Milton",
+     "Anker Stefan D",
+     "Butler Javed",
+     "Filippatos Gerasimos",
+     "Pocock Stuart J",
+     "Carson Peter",
+     "Januzzi James",
+     "Verma Subodh",
+     "Tsutsui Hiroyuki",
+     "Brueckmann Martina",
+     "Jamal Waheed",
+     "Kimura Karen",
+     "Schnee Janet",
+     "Zeller Cordula",
+     "Cotton Daniel",
+     "Bocchi Edimar",
+     "B&#xf6;hm Michael",
+     "Choi Dong-Ju",
+     "Chopra Vijay",
+     "Chuquiure Eduardo",
+     "Giannetti Nadia",
+     "Janssens Stefan",
+     "Zhang Jian",
+     "Gonzalez Juanatey Jose R",
+     "Kaul Sanjay",
+     "Brunner-La Rocca Hans-Peter",
+     "Merkely Bela",
+     "Nicholls Stephen J",
+     "Perrone Sergio",
+     "Pina Ileana",
+     "Ponikowski Piotr",
+     "Sattar Naveed",
+     "Senni Michele",
+     "Seronde Marie-France",
+     "Spinar Jindrich",
+     "Squire Iain",
+     "Taddei Stefano",
+     "Wanner Christoph",
+     "Zannad Faiez",
+     "EMPEROR-Reduced Trial Investigators"
+    ],
+    "journal": "The New England journal of medicine",
+    "year": "2020",
+    "doi": "10.1056/NEJMoa2022190",
+    "volume": "383",
+    "issue": "15",
+    "pages": "1413-1424",
+    "abstract_sections": [
+     {
+      "label": "BACKGROUND",
+      "text": "Sodium-glucose cotransporter 2 (SGLT2) inhibitors reduce the risk of hospitalization for heart failure in patients regardless of the presence or absence of diabetes. More evidence is needed regarding the effects of these drugs in patients across the broad spectrum of heart failure, including those with a markedly reduced ejection fraction."
+     },
+     {
+      "label": "METHODS",
+      "text": "In this double-blind trial, we randomly assigned 3730 patients with class II, III, or IV heart failure and an ejection fraction of 40% or less to receive empagliflozin (10 mg once daily) or placebo, in addition to recommended therapy. The primary outcome was a composite of cardiovascular death or hospitalization for worsening heart failure."
+     },
+     {
+      "label": "RESULTS",
+      "text": "During a median of 16 months, a primary outcome event occurred in 361 of 1863 patients (19.4%) in the empagliflozin group and in 462 of 1867 patients (24.7%) in the placebo group (hazard ratio for cardiovascular death or hospitalization for heart failure, 0.75; 95% confidence interval [CI], 0.65 to 0.86; P<0.001). The effect of empagliflozin on the primary outcome was consistent in patients regardless of the presence or absence of diabetes. The total number of hospitalizations for heart failure was lower in the empagliflozin group than in the placebo group (hazard ratio, 0.70; 95% CI, 0.58 to 0.85; P<0.001). The annual rate of decline in the estimated glomerular filtration rate was slower in the empagliflozin group than in the placebo group (-0.55 vs. -2.28 ml per minute per 1.73 mof body-surface area per year, P<0.001), and empagliflozin-treated patients had a lower risk of serious renal outcomes. Uncomplicated genital tract infection was reported more frequently with empagliflozin."
+     },
+     {
+      "label": "CONCLUSIONS",
+      "text": "Among patients receiving recommended therapy for heart failure, those in the empagliflozin group had a lower risk of cardiovascular death or hospitalization for heart failure than those in the placebo group, regardless of the presence or absence of diabetes. (Funded by Boehringer Ingelheim and Eli Lilly; EMPEROR-Reduced ClinicalTrials.gov number, NCT03057977.)."
+     }
+    ],
+    "keywords": [],
+    "mesh_terms": [
+     "Aged",
+     "Benzhydryl Compounds",
+     "Cardiovascular Diseases",
+     "Diabetes Mellitus, Type 2",
+     "Disease Progression",
+     "Double-Blind Method",
+     "Female",
+     "Glomerular Filtration Rate",
+     "Glucosides",
+     "Heart Failure",
+     "Hospitalization",
+     "Humans",
+     "Male",
+     "Middle Aged",
+     "Proportional Hazards Models",
+     "Renal Insufficiency, Chronic",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "Stroke Volume"
+    ],
+    "pmc_id": ""
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:08:48+00:00"
+  },
+  {
+   "key": "get_trial {\"nctId\": \"nct03057977\"}",
+   "tool": "get_trial",
+   "args": {
+    "nctId": "NCT03057977"
+   },
+   "variant": "current",
+   "response": {
+    "nct_id": "NCT03057977",
+    "title": "EMPagliflozin outcomE tRial in Patients With chrOnic heaRt Failure With Reduced Ejection Fraction (EMPEROR-Reduced)",
+    "status": "COMPLETED",
+    "phase": "PHASE3",
+    "conditions": [
+     "Heart Failure"
+    ],
+    "interventions": [
+     {
+      "type": "DRUG",
+      "name": "Empagliflozin"
+     },
+     {
+      "type": "DRUG",
+      "name": "Placebo"
+     }
+    ],
+    "enrollment": 3730,
+    "sponsor": "Boehringer Ingelheim",
+    "start_date": "2017-03-06",
+    "completion_date": "2020-05-28",
+    "study_type": "INTERVENTIONAL",
+    "url": "https://clinicaltrials.gov/study/NCT03057977",
+    "official_title": "A Phase III Randomised, Double-blind Trial to Evaluate Efficacy and Safety of Once Daily Empagliflozin 10 mg Compared to Placebo, in Patients With Chronic Heart Failure With Reduced Ejection Fraction (HFrEF)",
+    "summary": "The aim of the study is to investigate the safety and efficacy of empagliflozin versus placebo on top of guideline-directed medical therapy in patients with heart failure with reduced ejection fraction.",
+    "eligibility": {
+     "criteria": "Inclusion criteria:\n\n* Male or female patient age \\>= 18 years at screening. For Japan only: Age \\>= 20 years at screening\n* Patients with chronic HF (Chronic Heart Failure) NYHA (New York Heart Association Classification) class II-IV and reduced EF (Ejection Fraction) (LVEF (Left Ventricular Ejection Fraction) \\<=40%) and elevated NT-proBNP (N-terminal of the prohormone brain natriuretic peptide)\n\n  * If EF \\>= 36% to \\<= 40%: NT-proBNP \\>= 2500 pg/ml or patients without AF (atrial fibrillation/atrial flutter) and NT-proBNP \\>= 5000 pg/ml for patients with AF\n  * If EF \\>= 31% to \\<= 35%: NT-proBNP \\>= 1000 pg/ml for patients without AF and NT-proBNP \\>=2000 pg/ml for patients with AF\n  * If EF\\<= 30%: NT-proBNP \\>= 600 pg/ml for patients without AF and NT-proBNP \\>=1200 pg/ml for patients with AF\n  * EF ≤ 40% and hospitalization for heart failure in the past 12 months: NTproBNP ≥ 600 pg/ml for patients without AF and NT-proBNP \\>= 1200 pg/ml for patients with AF\n* Appropriate dose of medical therapy for HF consistent with prevailing local and international CV (Cardiovascular) guidelines, stable for at least 1 week prior to Visit 1\n* Appropriate use of medical devices such as cardioverter defibrillator (ICD) or a cardiac resynchronization therapy (CRT) consistent with prevailing local or international CV guidelines\n* Signed and dated written ICF (Informed Consent Form)\n* Further inclusion criteria apply\n\nExclusion criteria:\n\n* Myocardial infarction, coronary artery bypass graft surgery, or other major cardiovascular surgery, stroke or TIA (Transient Ischaemic Attack) in past 90 days prior to Visit 1\n* Heart transplant recipient, or listed for heart transplant\n* Acute decompensated HF\n* Systolic blood pressure (SBP) \\>= 180 mmHg at Visit 2.\n* Symptomatic hypotension and/or a SBP \\< 100 mmHg\n* Indication of liver disease\n* Impaired renal function, defined as eGFR (Estimated Glomerular Filtration Rate) \\< 20 mL/min/1.73 m2 (CKD-EPI (Chronic Kidney Disease - Epidemiology Collaboration Equation)) or requiring dialysis\n* History of ketoacidosis\n* Current use or prior use of a SGLT (Sodium-glucose co-transporter)-2 inhibitor or combined SGLT-1 and 2 inhibitor\n* Currently enrolled in another investigational device or drug study\n* Known allergy or hypersensitivity to empagliflozin or other SGLT-2 inhibitors\n* Women who are pregnant, nursing, or who plan to become pregnant while in the trial\n* Further exclusion criteria apply",
+     "gender": "ALL",
+     "minimum_age": "18 Years",
+     "maximum_age": "",
+     "healthy_volunteers": "false"
+    },
+    "design": {
+     "allocation": "RANDOMIZED",
+     "intervention_model": "PARALLEL",
+     "primary_purpose": "TREATMENT",
+     "masking": "DOUBLE",
+     "who_masked": [
+      "PARTICIPANT",
+      "INVESTIGATOR"
+     ]
+    },
+    "arms": [
+     {
+      "label": "Empagliflozin",
+      "type": "EXPERIMENTAL",
+      "description": "",
+      "intervention_names": [
+       "Drug: Empagliflozin"
+      ]
+     },
+     {
+      "label": "Placebo",
+      "type": "PLACEBO_COMPARATOR",
+      "description": "",
+      "intervention_names": [
+       "Drug: Placebo"
+      ]
+     }
+    ],
+    "primary_outcomes": [
+     {
+      "measure": "Time to the First Event of Adjudicated Cardiovascular (CV) Death or Adjudicated Hospitalisation for Heart Failure (HHF)",
+      "description": "Time to the first event of adjudicated cardiovascular (CV) death or adjudicated hospitalisation for heart failure (HHF). The incidence rate per 100 patient years (100 \\* number of patients with event /time at risk \\[years\\]) is presented. With time at risk \\[year\\] calculated as: Sum of time at risk \\[days\\] over all patients in a treatment group / 365.25.\n\nPatients without a specific endpoint event were censored at the last date the patient was known to be free of the event or at the end of the planned treatment period, whichever was earlier.\n\nUnit of Measure: Patients with events per 100 patient-years (pt-yrs) at risk.",
+      "time_frame": "From randomisation until completion of the planned treatment period, up to 1040 days."
+     }
+    ],
+    "secondary_outcomes": [
+     {
+      "measure": "Occurrence of Adjudicated Hospitalisation for Heart Failure (HHF) (First and Recurrent)",
+      "description": "Reported is the total number of HHF events (first and recurrent) which occurred.\n\nAll data up to the end of the planned treatment period (including the data after the end of treatment for patients not completing the treatment period as planned) from all randomised patients was used.",
+      "time_frame": "From randomisation until completion of the planned treatment phase, up to 1040 days."
+     },
+     {
+      "measure": "eGFR (CKD-EPI) cr Slope of Change From Baseline",
+      "description": "Glomerular filtration rate estimated by the chronic kidney disease epidemiology collaboration formula with serum creatinine measurement (eGFR (CKD-EPI)cr) \\[mL/min/1.73m2\\] slope of change from baseline.\n\nAvailable on-treatment change-from-baseline data were to be used. Patients without on-treatment data after randomisation were not to be included in this analysis. Slope represents the long term effect on eGFR.\n\nTimepoints after baseline were included in calculation of slope of change from baseline. Descriptive statistic (mean(standard error)) is reported.",
+      "time_frame": "Assessed at baseline, week 4, 12, 32, 52, 76, 100, 124, 148 and at end of treatment (EOT), up to 1040 days."
+     },
+     {
+      "measure": "Time to First Event in Composite Renal Endpoint: Chronic Dialysis, Renal Transplant or Sustained Reduction of eGFR(CKD-EPI)cr",
+      "description": "Time to the first event in the composite renal endpoint: chronic dialysis (with a frequency of twice per week or more for at least 90 days), renal transplant, or sustained reduction in Glomerular filtration rate estimated by the chronic kidney disease epidemiology collaboration formula with serum creatinine measurement (eGFR (CKD-EPI)cr).\n\nThe incidence rate per 100 patient years (100 \\* number of patients with event /time at risk \\[years\\]) is presented. With time at risk \\[year\\] calculated as: Sum of time at risk \\[days\\] over all patients in a treatment group / 365.25.\n\nPatients without a specific endpoint event were censored at the last date the patient was known to be free of the event or at the end of the planned treatment period, whichever was earlier.\n\nUnit of Measure: Patients with events per 100 patient-years (pt-yrs) at risk.",
+      "time_frame": "From randomisation until completion of the planned treatment period, up to 1040 days."
+     },
+     {
+      "measure": "Time to First Adjudicated Hospitalisation for Heart Failure (HHF)",
+      "description": "Time to first adjudicated Hospitalisation for Heart Failure (HHF). The incidence rate per 100 patient years (100 \\* number of patients with event /time at risk \\[years\\]) is presented. With time at risk \\[year\\] calculated as: Sum of time at risk \\[days\\] over all patients in a treatment group / 365.25. Patients without a specific endpoint event were censored at the last date the patient was known to be free of the event or at the end of the planned treatment period, whichever was earlier.\n\nUnit of Measure: Patients with events per 100 patient-years (pt-yrs) at risk.",
+      "time_frame": "From randomisation until completion of the planned treatment period, up to 1040 days."
+     },
+     {
+      "measure": "Time to Adjudicated Cardiovascular (CV) Death",
+      "description": "Time to adjudicated CV (Cardiovascular) death. The incidence rate (patients with events per 100 person years at risk) is reported.\n\nThe incidence rate per 100 patient years (100 \\* number of patients with event /time at risk \\[years\\]) is presented. With time at risk \\[year\\] calculated as: Sum of time at risk \\[days\\] over all patients in a treatment group / 365.25.\n\nPatients without a specific endpoint event were censored at the last date the patient was known to be free of the event or at the end of the planned treatment period, whichever was earlier.\n\nUnit of Measure: Patients with events per 100 patient-years (pt-yrs) at risk.",
+      "time_frame": "From randomisation until completion of the planned treatment period, up to 1040 days."
+     },
+     {
+      "measure": "Time to All-cause Mortality",
+      "description": "Time to all-cause mortality. The incidence rate (patients with events per 100 person years at risk) is reported.\n\nThe incidence rate per 100 patient years (100 \\* number of patients with event /time at risk \\[years\\]) is presented. With time at risk \\[year\\] calculated as: Sum of time at risk \\[days\\] over all patients in a treatment group / 365.25.\n\nPatients without a specific endpoint event were censored at the last date the patient was known to be free of the event or at the end of the planned treatment period, whichever was earlier.\n\nUnit of Measure: Patients with events per 100 patient-years (pt-yrs) at risk.",
+      "time_frame": "From randomisation until completion of the planned treatment period, up to 1040 days."
+     },
+     {
+      "measure": "Time to Onset of Diabetes Mellitus (DM)",
+      "description": "Time to onset of DM (Glycated haemoglobin (HbA1c) ≥6.5% or as diagnosed by the investigator) in patients with pre-DM (no history of DM and no HbA1c ≥6.5% before treatment, and a pre-treatment HbA1c value of 5.7 to \\<6.5%). The incidence rate (patients with events per 100 person years at risk) is reported.\n\nThe incidence rate per 100 patient years (100 \\* number of patients with event /time at risk \\[years\\]) is presented. With time at risk \\[year\\] calculated as: Sum of time at risk \\[days\\] over all patients in a treatment group / 365.25.\n\nPatients without a specific endpoint event were censored at the last date the patient was known to be free of the event or at the end of the planned treatment period, whichever was earlier.\n\nUnit of Measure: Patients with events per 100 patient-years (pt-yrs) at risk.",
+      "time_frame": "From randomisation until completion of the planned treatment period, up to 1040 days."
+     },
+     {
+      "measure": "Change From Baseline in KCCQ (Kansas City Cardiomyopathy Questionnaire) Clinical Summary Score at Week 52",
+      "description": "Change from baseline in KCCQ (Kansas City cardiomyopathy questionnaire) clinical summary score at Week 52. The KCCQ is a 23-item self-administered questionnaire designed to evaluate physical limitations, symptoms (frequency, severity, and changes over time), social limitations, selfefficacy, and quality of life in patients with Heart Failure. The KCCQ-clinical summary score comprises the following domains: Symptom frequency, symptom burden and physical limitation. The score is calculated by summing domain responses and then transforming scores to a 0-100 unit scale with higher scores indicating better health status.\n\nFor patients who died, a worst score (score of 0) is imputed at all subsequent scheduled visits after the date of death.\n\nStandard error is adjusted standard error. Change from baseline in KCCQ-score at week 52 was modeled using a MMRM with visit (week 12, 32 and 52) as repeated measures, adjusted mean (standard error) at week 52 is reported.",
+      "time_frame": "Assessed at baseline, week 12, week 32 and week 52."
+     },
+     {
+      "measure": "Number of All-cause Hospitalizations (First and Recurrent)",
+      "description": "Number of all-cause hospitalizations (first and recurrent).",
+      "time_frame": "From randomisation until completion of the planned treatment phase, up to 1040 days."
+     }
+    ],
+    "locations_count": 520,
+    "lead_investigator": "Boehringer Ingelheim",
+    "associated_pmids": [
+     "39217550",
+     "38770818",
+     "38587259",
+     "38558314",
+     "38439582",
+     "38037709",
+     "37942680",
+     "37715769",
+     "37621153",
+     "36881400",
+     "36565199",
+     "36129693",
+     "36017745",
+     "35711093",
+     "35687107",
+     "35331406",
+     "34957660",
+     "34861154",
+     "34861151",
+     "34556320",
+     "34556318",
+     "34459213",
+     "34423361",
+     "34184057",
+     "33736821",
+     "33736819",
+     "33420498",
+     "33175585",
+     "33095032",
+     "33081531",
+     "32865377",
+     "31081589"
+    ]
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:08:48+00:00"
+  }
+ ]
+}

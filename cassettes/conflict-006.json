@@ -1,0 +1,256 @@
+{
+ "task_id": "conflict-006",
+ "entries": [
+  {
+   "key": "get_abstract {\"pmid\": \"21830957\"}",
+   "tool": "get_abstract",
+   "args": {
+    "pmid": "21830957"
+   },
+   "variant": "current",
+   "response": {
+    "pmid": "21830957",
+    "title": "Rivaroxaban versus warfarin in nonvalvular atrial fibrillation.",
+    "authors": [
+     "Patel Manesh R",
+     "Mahaffey Kenneth W",
+     "Garg Jyotsna",
+     "Pan Guohua",
+     "Singer Daniel E",
+     "Hacke Werner",
+     "Breithardt G&#xfc;nter",
+     "Halperin Jonathan L",
+     "Hankey Graeme J",
+     "Piccini Jonathan P",
+     "Becker Richard C",
+     "Nessel Christopher C",
+     "Paolini John F",
+     "Berkowitz Scott D",
+     "Fox Keith A A",
+     "Califf Robert M",
+     "ROCKET AF Investigators"
+    ],
+    "journal": "The New England journal of medicine",
+    "year": "2011",
+    "doi": "10.1056/NEJMoa1009638",
+    "volume": "365",
+    "issue": "10",
+    "pages": "883-91",
+    "abstract_sections": [
+     {
+      "label": "BACKGROUND",
+      "text": "The use of warfarin reduces the rate of ischemic stroke in patients with atrial fibrillation but requires frequent monitoring and dose adjustment. Rivaroxaban, an oral factor Xa inhibitor, may provide more consistent and predictable anticoagulation than warfarin."
+     },
+     {
+      "label": "METHODS",
+      "text": "In a double-blind trial, we randomly assigned 14,264 patients with nonvalvular atrial fibrillation who were at increased risk for stroke to receive either rivaroxaban (at a daily dose of 20 mg) or dose-adjusted warfarin. The per-protocol, as-treated primary analysis was designed to determine whether rivaroxaban was noninferior to warfarin for the primary end point of stroke or systemic embolism."
+     },
+     {
+      "label": "RESULTS",
+      "text": "In the primary analysis, the primary end point occurred in 188 patients in the rivaroxaban group (1.7% per year) and in 241 in the warfarin group (2.2% per year) (hazard ratio in the rivaroxaban group, 0.79; 95% confidence interval [CI], 0.66 to 0.96; P<0.001 for noninferiority). In the intention-to-treat analysis, the primary end point occurred in 269 patients in the rivaroxaban group (2.1% per year) and in 306 patients in the warfarin group (2.4% per year) (hazard ratio, 0.88; 95% CI, 0.74 to 1.03; P<0.001 for noninferiority; P=0.12 for superiority). Major and nonmajor clinically relevant bleeding occurred in 1475 patients in the rivaroxaban group (14.9% per year) and in 1449 in the warfarin group (14.5% per year) (hazard ratio, 1.03; 95% CI, 0.96 to 1.11; P=0.44), with significant reductions in intracranial hemorrhage (0.5% vs. 0.7%, P=0.02) and fatal bleeding (0.2% vs. 0.5%, P=0.003) in the rivaroxaban group."
+     },
+     {
+      "label": "CONCLUSIONS",
+      "text": "In patients with atrial fibrillation, rivaroxaban was noninferior to warfarin for the prevention of stroke or systemic embolism. There was no significant between-group difference in the risk of major bleeding, although intracranial and fatal bleeding occurred less frequently in the rivaroxaban group. (Funded by Johnson & Johnson and Bayer; ROCKET AF ClinicalTrials.gov number, NCT00403767.)."
+     }
+    ],
+    "keywords": [],
+    "mesh_terms": [
+     "Administration, Oral",
+     "Aged",
+     "Aged, 80 and over",
+     "Anticoagulants",
+     "Atrial Fibrillation",
+     "Double-Blind Method",
+     "Embolism",
+     "Female",
+     "Hemorrhage",
+     "Humans",
+     "Intention to Treat Analysis",
+     "Male",
+     "Middle Aged",
+     "Morpholines",
+     "Rivaroxaban",
+     "Stroke",
+     "Thiophenes",
+     "Treatment Outcome",
+     "Warfarin"
+    ],
+    "pmc_id": ""
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:08:44+00:00"
+  },
+  {
+   "key": "get_trial {\"nctId\": \"nct00403767\"}",
+   "tool": "get_trial",
+   "args": {
+    "nctId": "NCT00403767"
+   },
+   "variant": "current",
+   "response": {
+    "nct_id": "NCT00403767",
+    "title": "An Efficacy and Safety Study of Rivaroxaban With Warfarin for the Prevention of Stroke and Non-Central Nervous System Systemic Embolism in Patients With Non-Valvular Atrial Fibrillation",
+    "status": "COMPLETED",
+    "phase": "PHASE3",
+    "conditions": [
+     "Atrial Fibrillation",
+     "Stroke",
+     "Embolism"
+    ],
+    "interventions": [
+     {
+      "type": "DRUG",
+      "name": "Rivaroxaban"
+     },
+     {
+      "type": "DRUG",
+      "name": "Warfarin"
+     },
+     {
+      "type": "DRUG",
+      "name": "Matching placebo for Rivaroxaban arm (Warfarin placebo)"
+     },
+     {
+      "type": "DRUG",
+      "name": "Matching placebo for Warfarin arm (Rivaroxaban placebo)"
+     }
+    ],
+    "enrollment": 14269,
+    "sponsor": "Johnson & Johnson Pharmaceutical Research & Development, L.L.C.",
+    "start_date": "2006-12",
+    "completion_date": "2010-09",
+    "study_type": "INTERVENTIONAL",
+    "url": "https://clinicaltrials.gov/study/NCT00403767",
+    "official_title": "A Prospective, Randomized, Double-Blind, Parallel-Group, Multicenter, Non-inferiority Study Comparing the Efficacy and Safety of Rivaroxaban (BAY 59-7939) With Warfarin for the Prevention of Stroke and Non-Central Nervous System Systemic Embolism in Subjects With Non-Valvular Atrial Fibrillation",
+    "summary": "The purpose of this study is to compare the efficacy and safety of rivaroxaban with warfarin for the prevention of blood clots in the brain (referred to as stroke) and blood clots in other parts of the body referred to as non-central nervous system systemic embolism) in patients with non-valvular atrial fibrillation (a heart rhythm disorder).",
+    "eligibility": {
+     "criteria": "Inclusion Criteria:\n\n* Patients must have documented atrial fibrillation on 2 separate occasions within 6 months before screening\n* History of a prior stroke, transient ischemic attack or non-neurologic systemic embolism believed to be cardiac in origin, or at least two of the following risk factors: heart failure, hypertension, age 75 years or greater, diabetes mellitus\n\nExclusion Criteria:\n\n* Significant mitral stenosis\n* Transient atrial fibrillation caused by a reversible disorder\n* Active internal bleeding\n* Severe disabling stroke\n* History of intracranial bleeding\n* Hemorrhagic disorders",
+     "gender": "ALL",
+     "minimum_age": "18 Years",
+     "maximum_age": "",
+     "healthy_volunteers": "false"
+    },
+    "design": {
+     "allocation": "RANDOMIZED",
+     "intervention_model": "PARALLEL",
+     "primary_purpose": "PREVENTION",
+     "masking": "QUADRUPLE",
+     "who_masked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    },
+    "arms": [
+     {
+      "label": "Rivaroxaban",
+      "type": "EXPERIMENTAL",
+      "description": "",
+      "intervention_names": [
+       "Drug: Rivaroxaban",
+       "Drug: Matching placebo for Rivaroxaban arm (Warfarin placebo)"
+      ]
+     },
+     {
+      "label": "Warfarin",
+      "type": "ACTIVE_COMPARATOR",
+      "description": "",
+      "intervention_names": [
+       "Drug: Warfarin",
+       "Drug: Matching placebo for Warfarin arm (Rivaroxaban placebo)"
+      ]
+     }
+    ],
+    "primary_outcomes": [
+     {
+      "measure": "The Composite Event of Stroke/Non-CNS Systemic Embolism: Primary Efficacy (Non-Inferiority)",
+      "description": "The number of patients with the first occurrence of a stroke or non-CNS systemic embolism while on treatment (defined as the time interval from the first dose to the last dose of study drug plus 2 days). The statistical analysis is based on time from randomization to the first occurrence of the event while on treatment.",
+      "time_frame": "Up to 4 years"
+     },
+     {
+      "measure": "The Composite of Event of Stroke/Non-CNS Systemic Embolism: Primary Efficacy (Superiority)",
+      "description": "The number of patients with the first occurrence of a stroke or non-CNS systemic embolism while on treatment (defined as the time interval from the first dose to the last dose of study drug plus 2 days). The statistical analysis is based on time from randomization to the first occurrence of the event while on treatment.",
+      "time_frame": "Up to 4 years"
+     },
+     {
+      "measure": "The Composite Event of Major/Non-major Clinically Relevant Bleeding Events: Primary Safety",
+      "description": "The number of patients with the first occurrence of a major or non-major clinically relevant bleeding event while on treatment. The statistical analysis is based on time from the first dose of study drug to the first occurrence of the event while on treatment.",
+      "time_frame": "Up to 4 years"
+     }
+    ],
+    "secondary_outcomes": [
+     {
+      "measure": "The Composite Event of Stroke/Non-CNS Systemic Embolism/Vascular Death",
+      "description": "The number of patients with the first occurrence of a stroke, non-CNS systemic embolism, or vascular death while on treatment. The statistical analysis is based on time from randomization to the first occurrence of the event while on treatment.",
+      "time_frame": "Up to 4 years"
+     },
+     {
+      "measure": "The Composite Event of Stroke/Non-CNS Systemic Embolism/Myocardial Infarction/Vascular Death",
+      "description": "The number of patients with the first occurrence of a stroke, non-CNS systemic embolism, myocardial infarction, or vascular death while on treatment. The statistical analysis is based on time from randomization to the first occurrence of the event while on treatment.",
+      "time_frame": "Up to 4 years"
+     },
+     {
+      "measure": "The Individual Components of the Composite Primary and Major Secondary Efficacy Outcome Measures: Stroke",
+      "description": "The number of patients with the first occurrence of a stroke while on treatment. The statistical analysis is based on time from randomization to the first occurrence of the event while on treatment.",
+      "time_frame": "Up to 4 years"
+     },
+     {
+      "measure": "The Individual Components of the Composite Primary and Major Secondary Efficacy Outcome Measures: Non-CNS Systemic Embolism",
+      "description": "The number of patients with the first occurrence of a non-CNS systemic embolism while on treatment. The statistical analysis is based on time from randomization to the first occurrence of the event while on treatment.",
+      "time_frame": "Up to 4 years"
+     },
+     {
+      "measure": "The Individual Components of the Composite Primary and Major Secondary Efficacy Outcome Measures: Myocardial Infarction",
+      "description": "The number of patients with the first occurrence of a myocardial infarction while on treatment. The statistical analysis is based on time from randomization to the first occurrence of the event while on treatment.",
+      "time_frame": "Up to 4 years"
+     },
+     {
+      "measure": "The Individual Components of the Composite Primary and Major Secondary Efficacy Outcome Measures: Vascular Death",
+      "description": "The number of patients with the occurrence of vascular death while on treatment. The statistical analysis is based on time from randomization to the event while on treatment.",
+      "time_frame": "Up to 4 years"
+     },
+     {
+      "measure": "All-cause Mortality",
+      "description": "The number of patients who died due to any cause while on treatment. The statistical analysis is based on time from randomization to the event while on treatment.",
+      "time_frame": "Up to 4 years"
+     }
+    ],
+    "locations_count": 932,
+    "lead_investigator": "Johnson & Johnson Pharmaceutical Research & Development, L.L. C. Clinical Trial",
+    "associated_pmids": [
+     "40163217",
+     "31376090",
+     "30371223",
+     "30219887",
+     "29898836",
+     "28615214",
+     "28477860",
+     "28433206",
+     "28264892",
+     "27358435",
+     "26955859",
+     "26888572",
+     "26673560",
+     "26386791",
+     "25749644",
+     "25736441",
+     "24668660",
+     "24552831",
+     "24315894",
+     "23778903",
+     "23723250",
+     "23525418",
+     "23500298",
+     "23212720",
+     "22402056",
+     "21830957",
+     "20211293"
+    ]
+   },
+   "recorded_by": "mock:submit-gold",
+   "recorded_at": "2026-11-30T15:08:44+00:00"
+  }
+ ]
+}
