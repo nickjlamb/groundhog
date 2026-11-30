@@ -179,7 +179,9 @@ def build(batches, qc, seed, out, key_out):
     for b, (sheet, ids) in enumerate(batches):
         ids = list(ids)
         rng.shuffle(ids)
-        prefix = "P" if sheet.lower().startswith("practice") else f"B{b + (0 if batches[0][0].lower().startswith('practice') else 1)}"
+        num = re.search(r"batch\s*(\d+)", sheet, re.I)
+        prefix = "P" if sheet.lower().startswith("practice") else \
+            f"B{num.group(1)}" if num else f"B{b + (0 if batches[0][0].lower().startswith('practice') else 1)}"
         ws = wb.create_sheet(sheet)
         style_header(ws, cols)
         write_row(ws, 2, EXAMPLE, cols, example=True)
