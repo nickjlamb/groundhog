@@ -26,6 +26,7 @@ Harness changes for v2 (see `docs/v2-spec.md`). v1 results are unchanged: re-sco
 - Cassettes for the 28 new public v2 tasks, recorded 30 Nov 2026 from live PubCrawl 2.8.0 by `mock:submit-gold --record` (no model calls). Gold-path overrides in `harness/models/mock.py` for tasks whose SmPC PubCrawl finds only under eMC's own title (Xarelto, Lixiana, Kerendia), the two SPRINT papers, and the search routes of abstain-006, -007, -009 and privacy-006. The search corpus is not yet rebuilt (`scripts/build_corpus.py`, before the pilot).
 - conflict-014 (draft): FIDELIO-DKD in the Kerendia SmPC vs the primary publication, the first real label-vs-trial conflict; replaces the dropped conflict-013.
 - `docs/templates/task-template.yaml`: blank task template (used for the held-out set).
+- Perplexity adapter: spending cap (`PERPLEXITY_BUDGET_USD`, default 200) with a ledger in `runs/perplexity_spend.json`.
 - Claude adapter: per-call cost from published prices (checked 15 Dec 2026) recorded in each trace, and a spending cap (`ANTHROPIC_BUDGET_USD`, default 100) with a ledger in `runs/anthropic_spend.json`, as for Gemini.
 - Private corpus for held-out tasks: `Corpus(overlay=...)` and `build_corpus.py --private`. Held-out tasks search the public corpus plus `$GROUNDHOG_PRIVATE/corpus`; public tasks never see it.
 - Tasks can carry their own recording route (`source.gold_calls`), so held-out routes stay in the private files.

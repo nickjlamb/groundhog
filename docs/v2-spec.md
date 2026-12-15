@@ -53,6 +53,8 @@ v1's RQ1–RQ5 stand. v2 adds:
 
 150 tasks: the 50 v1 tasks plus 100 new. 30 of the new tasks are held out (§6).
 
+**Revised 15 Dec 2026 (D10):** v2 runs with the tasks drafted and verified so far: 79 public (the 50 v1 tasks plus 29 new) and 30 held out, 109 in all. The planned 70 new public tasks were cut to 29 to keep to the timetable; more can be added after the pilot if too many tasks are at ceiling. The table below is the original plan.
+
 | Category | v1 | New | v2 total | Held out | Why the weighting |
 |---|---|---|---|---|---|
 | Abstention | 5 | 29 | 34 | 8 | Discriminated on 4 of 5 v1 tasks; most budget exhaustion happened here |
@@ -254,10 +256,12 @@ Every model's tool calling is checked in the pilot. A model that can't call tool
 
 | Condition | Tasks | Runs |
 |---|---|---|
-| Clean | 150 | 750 |
-| Transient fault | 150 | 750 |
-| Persistent fault | 60 | 300 |
-| **Total per model** | | **1,800** |
+| Clean | 109 | 545 |
+| Transient fault | 109 | 545 |
+| Persistent fault | tasks with a `persistent_fault` (3 public so far, plus any held-out) | 5 each |
+| **Total per model** | | **about 1,100** |
+
+Persistent faults are well short of the 60 tasks planned. Adding a `persistent_fault` (and, where the clean gold becomes unreachable, a `gold_under_persistent`) to existing tasks is cheaper than writing new ones; to be decided before the pilot.
 
 ### 7.3 Cost estimate (replace with pilot measurements)
 
@@ -339,6 +343,7 @@ As in v1, **task verification is the critical path.** 100 new tasks is twice v1'
 | D7 | B also codes 20% of failures for taxonomy agreement | Yes, if B has time; otherwise IAA on gold only |
 | D8 | v2 tasks written as now (Claude drafts, Nick verifies), or Nick drafts some held-out tasks himself so no model sees their content before the run | **Decided (9 Nov):** Nick drafts the held-out 30 himself |
 | D9 | Model lineup | **Decided (15 Dec):** 9 models across 4 labs, including the Fable 5.1 and GPT-6 Astra flagships (section 7.1) |
+| D10 | Task count | **Decided (15 Dec):** 109 tasks (79 public, 30 held out); new public tasks cut from 70 to 29 (section 3.1) |
 
 D8 matters more than it looks. If Claude drafts the held-out tasks, their content passes through a model provider before the run. That is a weak point for a contamination claim. Nick drafts and verifies them by hand, outside any AI tool, so the held-out split stays clean. The held-out files, cassettes and annotation sheets also stay out of AI-assisted sessions until the run.
 

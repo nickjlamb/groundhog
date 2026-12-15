@@ -306,3 +306,14 @@ def test_private_corpus_overlay(tmp_path, monkeypatch):
     monkeypatch.setenv("GROUNDHOG_PRIVATE", str(tmp_path / "priv"))
     assert set(gateway.shared_corpus(False).articles) == {"1"}     # public tasks never see private articles
     assert set(gateway.shared_corpus(True).articles) == {"1", "2"}
+
+
+def test_perplexity_cap(tmp_path, monkeypatch):
+    from harness.models import perplexity_model as pm
+    monkeypatch.setattr(pm, "LEDGER", tmp_path / "spend.json")
+    pm._add_spend(3.5, "openai/gpt-6-astra")
+    assert pm.spent() == 3.5
+    m = pm.PerplexityModel.__new__(pm.PerplexityModel)
+    m.budget = 3.0
+    with pytest.raises(pm.BudgetExceeded):
+        m.complete("sys", [], [])

@@ -7,6 +7,10 @@ POST https://api.perplexity.ai/v1/agent, Responses-style: custom tools are
 back as "function_call_output" items. Each request resends the whole
 conversation, so no server-side state is relied on.
 
+Spending cap: Perplexity reports each call's cost; it is added to a ledger,
+runs/perplexity_spend.json. A call that would start with the ledger at or above
+PERPLEXITY_BUDGET_USD (default 200) raises BudgetExceeded instead of spending.
+
 Needs PERPLEXITY_API_KEY. Uses only the standard library.
 """
 
@@ -15,8 +19,33 @@ import os
 import time
 import urllib.error
 import urllib.request
+from pathlib import Path
 
 ENDPOINT = "https://api.perplexity.ai/v1/agent"
+LEDGER = Path(__file__).resolve().parents[2] / "runs" / "perplexity_spend.json"
+
+
+class BudgetExceeded(RuntimeError):
+    pass
+
+
+def spent() -> float:
+    try:
+        return json.loads(LEDGER.read_text())["usd"]
+    except (OSError, ValueError, KeyError):
+        return 0.0
+
+
+def _add_spend(usd: float, model: str):
+    LEDGER.parent.mkdir(parents=True, exist_ok=True)
+    data = {"usd": 0.0, "by_model": {}}
+    try:
+        data = json.loads(LEDGER.read_text())
+    except (OSError, ValueError):
+        pass
+    data["usd"] = round(data.get("usd", 0.0) + usd, 6)
+    data.setdefault("by_model", {})[model] = round(data["by_model"].get(model, 0.0) + usd, 6)
+    LEDGER.write_text(json.dumps(data, indent=1))
 
 
 def to_input(messages: list[dict]) -> list[dict]:
@@ -71,8 +100,11 @@ class PerplexityModel:
         self.timeout = timeout
         self.name = f"perplexity:{model_id}"
         self.key = os.environ["PERPLEXITY_API_KEY"]
+        self.budget = float(os.environ.get("PERPLEXITY_BUDGET_USD", "200"))
 
     def complete(self, system, messages, tools):
+        if spent() >= self.budget:
+            raise BudgetExceeded(f"Perplexity spend ${spent():.2f} has reached the ${self.budget:.2f} cap")
         payload = {"model": self.model_id, "instructions": system, "input": to_input(messages),
                    "tools": to_tools(tools), "max_output_tokens": self.max_output_tokens, "store": False}
         req = urllib.request.Request(ENDPOINT, data=json.dumps(payload).encode(), method="POST",
@@ -84,7 +116,9 @@ class PerplexityModel:
             _last_request[0] = time.time()
             try:
                 with urllib.request.urlopen(req, timeout=self.timeout) as r:
-                    return parse_response(json.loads(r.read()))
+                    out = parse_response(json.loads(r.read()))
+                _add_spend(out["usage"]["cost_usd"] or 0.0, self.model_id)
+                return out
             except urllib.error.HTTPError as e:
                 if e.code not in (429, 500, 502, 503, 504) or wait is None:
                     raise
