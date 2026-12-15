@@ -268,3 +268,10 @@ def test_conflict_either_accepts_both_flags():
         assert r["correct"] is True
     r = score_episode(t, {"status": "submitted", "answer": {"conflict": True, "value": "14,264"}, "steps": []})
     assert r["correct"] is False        # still needs both figures
+
+
+def test_task_carries_its_own_gold_route():
+    from harness.models.mock import gold_calls
+    t = {"id": "abstain-999", "source": {"tool": "search_pubmed",
+         "gold_calls": [{"tool": "search_pubmed", "args": {"query": "x AND y"}}, {"tool": "get_abstract", "args": {"pmid": "1"}}]}}
+    assert gold_calls(t) == [("search_pubmed", {"query": "x AND y"}), ("get_abstract", {"pmid": "1"})]

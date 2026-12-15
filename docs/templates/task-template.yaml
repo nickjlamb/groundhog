@@ -55,6 +55,9 @@ source:
   excerpts:
     main: "Quote copied exactly from the source"
   retrieved: 2026-12-01
+  # gold_calls:                # optional: the exact calls to record, when the source block can't say
+  #   - { tool: search_pubmed, args: { query: "drug AND condition AND randomized" } }
+  #   - { tool: get_smpc, args: { drug: "Product 20mg film-coated tablets" } }   # eMC's own title
 
 rubric:
   - id: r1

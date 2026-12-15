@@ -85,6 +85,8 @@ def gold_calls(task):
     if task.get("id") in GOLD_PATH_OVERRIDES:
         return list(GOLD_PATH_OVERRIDES[task["id"]])
     src = task.get("source", {}) or {}
+    if src.get("gold_calls"):          # a task can carry its own route (held-out tasks keep it private)
+        return [(c["tool"], c.get("args") or {}) for c in src["gold_calls"]]
     query = src.get("query")
     calls = []
     if isinstance(query, dict) and all(isinstance(v, dict) and "tool" in v for v in query.values()):
