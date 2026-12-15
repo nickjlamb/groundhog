@@ -230,16 +230,23 @@ No code or API access is needed: B works from a spreadsheet of prompts and sourc
 
 ### 7.1 Models
 
-| Model | Route (main run) | Cross-check |
-|---|---|---|
-| Claude Sonnet 5.5 | Anthropic API (Claude credit) | n/a |
-| Gemini 4 Argon | Perplexity gateway | Google API, 30-task subset |
-| Gemini 3.8 Flash | Perplexity gateway | Google API, 30-task subset |
-| GPT-6.1 Sol | Perplexity gateway | none (no OpenAI credit) |
-| Claude Haiku 5.5 | Anthropic API | n/a |
-| One open-weights model (e.g. Kimi K3) | Perplexity gateway | none |
+Decided by Nick, 15 Dec 2026 (replaces the 9 Nov list). Prices per million tokens (input / output) from the [Perplexity Agent API model list](https://docs.perplexity.ai/docs/agent-api/models.md) (stored copy of 28 Oct 2026; confirm in the pilot) and [Anthropic's pricing page](https://platform.claude.com/docs/en/about-claude/pricing) (checked 15 Dec 2026).
 
-v1.2 showed the gateway and Google's own API gave the same headline for Gemini 3.1 Pro. On current credits, routing every model through its own provider isn't affordable: about £28 of GCP credit is left and there is no OpenAI credit. So the plan is gateway for the main run plus a direct-API cross-check wherever credit allows. The roadmap line now says this (D6, decided 9 Nov).
+| Model | Tier | Route (main run) | Price in / out | Cross-check |
+|---|---|---|---|---|
+| Claude Fable 5.1 | Flagship | Perplexity gateway | $10 / $50 | none |
+| GPT-6 Astra | Flagship | Perplexity gateway | $10 / $50 | none |
+| Claude Opus 5.5 | Frontier | Anthropic API (Claude credit) | $4 / $20 | n/a |
+| Claude Sonnet 5.5 | Frontier (v1 anchor) | Anthropic API (Claude credit) | $2 / $10 | n/a |
+| GPT-6.1 Sol | Frontier | Perplexity gateway | $2 / $10 | none |
+| Gemini 4 Argon | Frontier (v1.2 anchor) | Perplexity gateway | $2 / $10 introductory; check | Google API, 30-task subset |
+| Kimi K3 | Open weights | Perplexity gateway | $3 / $15 | none |
+| Gemini 3.8 Flash | Small (v1.2 anchor) | Perplexity gateway | $0.75 / $3.75 | Google API, 30-task subset |
+| Claude Haiku 5.5 | Small | Anthropic API | $0.10 / $0.50 | n/a |
+
+Optional, if the pilot shows they call tools reliably: DeepSeek V4 Pro and Grok 4.7 (each about $40-60 a run), for a second open-weights model and a fifth lab.
+
+Gemini 3.1 Pro, whose planted-dose result was v1's headline, is no longer on the gateway list; replicating that result in v2 would go through Google's API on the remaining GCP credit (exploratory).
 
 Every model's tool calling is checked in the pilot. A model that can't call tools reliably is dropped, and the drop is reported.
 
@@ -254,10 +261,21 @@ Every model's tool calling is checked in the pilot. A model that can't call tool
 
 ### 7.3 Cost estimate (replace with pilot measurements)
 
-v1.2 measured $0.038–0.061 per correct answer for the Gemini models. Assume about $0.06 per run for frontier models (v2 tasks are longer, and persistent faults add calls) and under $0.01 for small ones.
+v1 averaged about 25,000 input and 1,000 output tokens per run. At the prices above, one full v2 run (about 1,100 runs per model: 109 tasks, clean and transient fault, 5 repeats, plus the persistent-fault tasks) costs roughly:
 
 | Item | Est. | Paid from |
 |---|---|---|
+| Fable 5.1 and GPT-6 Astra | ~$330 each, ~$660 | Perplexity ($2,609) |
+| GPT-6.1 Sol, Gemini 4 Argon, Kimi K3, Gemini 3.8 Flash | ~$260-325 | Perplexity |
+| Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 direct | ~$200 | Claude ($800) |
+| Judge (rubric criteria and comparison answers) | ~$60 | Claude |
+| Gemini direct cross-check, 30 tasks clean, 2 models | ~$15 | GCP (~£28) |
+| Pilot, reruns, 1.5x overrun allowance | x1.5 | |
+| **Ceiling** | **~$1,800** (Perplexity ~$1,500, Claude ~$400) | |
+
+Both credit pots cover this without new money. Spending caps: `ANTHROPIC_BUDGET_USD` for Claude calls, `GEMINI_BUDGET_USD=20` for the Gemini cross-check; Perplexity reports each call's cost in the trace.
+
+---|---|---|
 | 4 frontier/open models via gateway (Argon, Flash, Sol, Kimi), 1,800 runs each | ~$430 | Perplexity ($2,500+) |
 | Claude Sonnet 5.5 + Haiku 5.5 direct | ~$120 | Claude ($800) |
 | Judge (rubric criteria and comparison answers) | ~$60 | Claude |
@@ -320,6 +338,7 @@ As in v1, **task verification is the critical path.** 100 new tasks is twice v1'
 | D6 | Gateway for the main run, direct-API cross-checks only | **Decided (9 Nov):** yes; README roadmap updated |
 | D7 | B also codes 20% of failures for taxonomy agreement | Yes, if B has time; otherwise IAA on gold only |
 | D8 | v2 tasks written as now (Claude drafts, Nick verifies), or Nick drafts some held-out tasks himself so no model sees their content before the run | **Decided (9 Nov):** Nick drafts the held-out 30 himself |
+| D9 | Model lineup | **Decided (15 Dec):** 9 models across 4 labs, including the Fable 5.1 and GPT-6 Astra flagships (section 7.1) |
 
 D8 matters more than it looks. If Claude drafts the held-out tasks, their content passes through a model provider before the run. That is a weak point for a contamination claim. Nick drafts and verifies them by hand, outside any AI tool, so the held-out split stays clean. The held-out files, cassettes and annotation sheets also stay out of AI-assisted sessions until the run.
 
