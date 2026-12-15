@@ -11,18 +11,26 @@ from .cassette import Cassette
 from .corpus import CORPUS_TOOLS, Corpus
 from .faults import FaultState
 from .paging import page_response, select_sections
+from .taskset import private_root
 from .tools import EXTERNAL, LOCAL, PAGED
 
 OFF_PATH = {"results": [], "note": "No results found."}
 LABEL_TOOLS = {"get_smpc", "get_uspi", "compare_labels"}
-_CORPUS = None
+_CORPUS = {}
 
 
-def shared_corpus():
-    global _CORPUS
-    if _CORPUS is None:
-        _CORPUS = Corpus()
-    return _CORPUS
+def shared_corpus(heldout: bool = False):
+    """The public corpus; for held-out tasks, the public corpus plus the private
+    one in $GROUNDHOG_PRIVATE/corpus. Public tasks never see private articles, so
+    public results reproduce without the private files."""
+    if heldout not in _CORPUS:
+        overlay = None
+        if heldout:
+            pr = private_root()
+            if pr is not None and (pr / "corpus").exists():
+                overlay = pr / "corpus"
+        _CORPUS[heldout] = Corpus(overlay=overlay)
+    return _CORPUS[heldout]
 
 
 def _secs(args):
@@ -56,7 +64,7 @@ class ReplayGateway(_Base):
     def __init__(self, task, cassette, fault: str = "F0", local_client=None, corpus=None):
         super().__init__(task, cassette, local_client)
         self.faults = FaultState(task, fault)
-        self.corpus = corpus if corpus is not None else shared_corpus()
+        self.corpus = corpus if corpus is not None else shared_corpus(task.get("split") == "heldout")
 
     def _lookup(self, tool, args, variant):
         """Return (response, served_by) or (None, None).

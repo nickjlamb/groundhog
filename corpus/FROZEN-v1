@@ -1,0 +1,2 @@
+Frozen 2026-11-06 for the v1 full run; v1 results depend on it (reproduce v1 from the v1.2.0 tag).
+Unfrozen 2026-12-15 by Nick's decision, to extend the corpus for v2. Re-freeze (corpus/FROZEN) before the v2 full run.

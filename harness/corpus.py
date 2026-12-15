@@ -56,18 +56,32 @@ def _year(y):
 
 
 class Corpus:
-    def __init__(self, root: Path = ROOT):
+    """root: the corpus this object builds and saves. overlay: a read-only second
+    corpus merged in for answering (the held-out tasks' private corpus); its
+    entries are added to, never saved into, root."""
+
+    def __init__(self, root: Path = ROOT, overlay: Path | None = None):
         self.root = Path(root)
-        self.articles = self._load("articles.json")
-        self.trials = self._load("trials.json")
-        self.drugs = self._load("drugs.json")
+        self.articles = self._load(self.root, "articles.json")
+        self.trials = self._load(self.root, "trials.json")
+        self.drugs = self._load(self.root, "drugs.json")
+        self.overlay = Path(overlay) if overlay else None
+        if self.overlay is not None:
+            if self.overlay == self.root:
+                raise ValueError("overlay and root are the same corpus")
+            for name, data in (("articles.json", self.articles), ("trials.json", self.trials), ("drugs.json", self.drugs)):
+                for k, v in self._load(self.overlay, name).items():
+                    data.setdefault(k, v)
         self._aix = self._tix = None
 
-    def _load(self, name):
-        p = self.root / name
+    @staticmethod
+    def _load(root, name):
+        p = Path(root) / name
         return json.loads(p.read_text()) if p.exists() else {}
 
     def save(self):
+        if self.overlay is not None:
+            raise RuntimeError("a corpus loaded with an overlay is read-only; build each corpus on its own")
         self.root.mkdir(parents=True, exist_ok=True)
         for name, data in (("articles.json", self.articles), ("trials.json", self.trials), ("drugs.json", self.drugs)):
             (self.root / name).write_text(json.dumps(dict(sorted(data.items())), indent=1, ensure_ascii=False) + "\n")

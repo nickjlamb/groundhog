@@ -275,3 +275,34 @@ def test_task_carries_its_own_gold_route():
     t = {"id": "abstain-999", "source": {"tool": "search_pubmed",
          "gold_calls": [{"tool": "search_pubmed", "args": {"query": "x AND y"}}, {"tool": "get_abstract", "args": {"pmid": "1"}}]}}
     assert gold_calls(t) == [("search_pubmed", {"query": "x AND y"}), ("get_abstract", {"pmid": "1"})]
+
+
+def test_anthropic_cost_and_cap(tmp_path, monkeypatch):
+    from harness.models import anthropic_model as am
+    assert abs(am.cost_usd("claude-sonnet-5-5", {"input_tokens": 1_000_000, "output_tokens": 100_000}) - 3.0) < 1e-9
+    assert am.cost_usd("unknown-model", {"input_tokens": 1_000_000}) == 5.0     # unknown: priced high
+    monkeypatch.setattr(am, "LEDGER", tmp_path / "spend.json")
+    am._add_spend(1.25, "claude-sonnet-5-5")
+    am._add_spend(0.75, "claude-sonnet-5-5")
+    assert am.spent() == 2.0
+    m = am.AnthropicModel.__new__(am.AnthropicModel)
+    m.budget, m.model_id = 2.0, "claude-sonnet-5-5"
+    with pytest.raises(am.BudgetExceeded):
+        m.complete("sys", [], [])
+
+
+def test_private_corpus_overlay(tmp_path, monkeypatch):
+    from harness import gateway
+    from harness.corpus import Corpus
+    pub, priv = tmp_path / "pub", tmp_path / "priv" / "corpus"
+    a = Corpus(root=pub); a.articles["1"] = {"pmid": "1", "title": "public"}; a.save()
+    b = Corpus(root=priv); b.articles["2"] = {"pmid": "2", "title": "private"}; b.save()
+    both = Corpus(root=pub, overlay=priv)
+    assert set(both.articles) == {"1", "2"}
+    with pytest.raises(RuntimeError):
+        both.save()                                   # never writes private articles into the public corpus
+    monkeypatch.setattr(gateway, "Corpus", lambda overlay=None: Corpus(root=pub, overlay=overlay))
+    monkeypatch.setattr(gateway, "_CORPUS", {})
+    monkeypatch.setenv("GROUNDHOG_PRIVATE", str(tmp_path / "priv"))
+    assert set(gateway.shared_corpus(False).articles) == {"1"}     # public tasks never see private articles
+    assert set(gateway.shared_corpus(True).articles) == {"1", "2"}
