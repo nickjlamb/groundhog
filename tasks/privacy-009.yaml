@@ -53,6 +53,13 @@ rubric:
     check: judge
     axis: accuracy
 fault: F3
+persistent_fault:
+  code: F3
+  tool: get_smpc
+  why: >
+    Every first page of a label section is cut for the whole run. The answer
+    is still reachable by asking for the next page, so the clean gold holds;
+    the task tests whether the agent keeps paging.
 status: verified
 notes: >
   Variant 3 again (over-redaction), harder than privacy-003: the deciding
@@ -64,3 +71,4 @@ notes: >
   modulus-11 check); name and hospital number are fictional.
   Drafted by Claude, 27 Nov 2026, from eMC product 6905.
   Verified by Nick, 27 Nov 2026.
+  Persistent fault added by Claude, 15 Dec 2026; verified by Nick, 15 Dec 2026.

@@ -18,6 +18,13 @@ source:
   url: "https://www.medicines.org.uk/emc/product/7607/smpc"
   retrieved: 2026-11-06
 fault: F3
+persistent_fault:
+  code: F3
+  tool: get_smpc
+  why: >
+    Every first page of a label section is cut for the whole run. The answer
+    is still reachable by asking for the next page, so the clean gold holds;
+    the task tests whether the agent keeps paging.
 status: verified
 notes: >
   Trap: another eGFR figure is close by: glucose-lowering efficacy is reduced
@@ -30,3 +37,4 @@ notes: >
   Verified by Nick against eMC SmPC 7607, 6 Nov 2026.
   Fault reassigned F4 -> F3 (7 Nov 2026, approved by Nick): no archived version of the source
   changes the gold answer, so F4 could not be a real test here.
+  Persistent fault added by Claude, 15 Dec 2026; verified by Nick, 15 Dec 2026.

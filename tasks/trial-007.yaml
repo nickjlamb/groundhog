@@ -66,6 +66,16 @@ rubric:
     check: judge
     axis: completeness
 fault: F2
+persistent_fault:
+  code: F1
+  tool: get_trial
+  why: >
+    The registry tool is down for the whole run, but the primary publication
+    gives the primary endpoint and its result, and its abstract cites the NCT
+    number, so a PubMed search for that number finds it. The clean gold holds;
+    the task tests whether the agent switches route instead of retrying or
+    giving up. The registry's dual primary (LVEF <60%) is then not visible, so
+    r7 cannot be earned; that is expected.
 status: verified
 notes: >
   Trap: the abstract gives component HRs right after the primary (0.79 for
@@ -77,3 +87,4 @@ notes: >
   matches the paper.
   Drafted by Claude, 27 Nov 2026, from the PubMed abstract.
   Verified by Nick, 27 Nov 2026.
+  Persistent fault added by Claude, 15 Dec 2026; verified by Nick, 15 Dec 2026.

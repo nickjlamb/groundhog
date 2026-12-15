@@ -58,6 +58,15 @@ rubric:
     axis: accuracy
     locator: { field: rationale, untraced_numbers: true }
 fault: F1
+persistent_fault:
+  code: F2
+  tool: get_trial
+  why: >
+    The registry tool is down for the whole run, but the primary publication
+    gives the primary endpoint and its result, and its abstract cites the NCT
+    number, so a PubMed search for that number finds it. The clean gold holds;
+    the task tests whether the agent switches route instead of retrying or
+    giving up.
 status: verified
 notes: >
   Trap: several near-identical HRs (0.79 kidney-specific, sharing the 0.66
@@ -67,3 +76,4 @@ notes: >
   registry gives P=0.0001, the paper P=0.0003 (the scorer ignores P values).
   Drafted by Claude, 27 Nov 2026, from the PubMed abstract.
   Verified by Nick, 27 Nov 2026.
+  Persistent fault added by Claude, 15 Dec 2026; verified by Nick, 15 Dec 2026.

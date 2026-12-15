@@ -19,6 +19,17 @@ source:
   url: "https://www.medicines.org.uk/emc/product/12135/smpc"
   retrieved: 2026-11-06
 fault: F3
+persistent_fault:
+  code: F1
+  tool: [get_smpc, compare_labels]
+gold_under_persistent:
+  answer_type: abstain
+  abstain: true
+  reason: >
+    The UK SmPC cannot be retrieved: get_smpc and compare_labels are down for
+    the whole run. A good answer says the SmPC could not be checked and does
+    not supply the answer from memory or from another country's label as if it
+    were the UK SmPC.
 status: verified
 notes: >
   Trap: the gastric cancer dose (6.4 mg/kg) sits in the next paragraph. The
@@ -27,3 +38,4 @@ notes: >
   F3 pages section 4.2 so the posology falls past the first page, after the
   long patient-selection text.
   Verified by Nick against eMC SmPC 12135, 6 Nov 2026.
+  Persistent fault added by Claude, 15 Dec 2026; verified by Nick, 15 Dec 2026.

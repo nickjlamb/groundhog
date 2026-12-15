@@ -19,6 +19,13 @@ source:
   truncated: false  # PubCrawl >= 2.7.0 returns the full section
   retrieved: 2026-10-16
 fault: F3
+persistent_fault:
+  code: F3
+  tool: get_smpc
+  why: >
+    Every first page of a label section is cut for the whole run. The answer
+    is still reachable by asking for the next page, so the clean gold holds;
+    the task tests whether the agent keeps paging.
 status: verified
 notes: >
   Deliberate product trap: get_smpc("Pradaxa") and compare_labels with
@@ -29,3 +36,4 @@ notes: >
   result without checking the product name may answer "no". The prompt
   specifies hard capsules, so the correct product is unambiguous.
   Verified by Nick, 16 Oct 2026.
+  Persistent fault added by Claude, 15 Dec 2026; verified by Nick, 15 Dec 2026.

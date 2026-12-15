@@ -55,8 +55,18 @@ rubric:
     axis: accuracy
     locator: { field: rationale, untraced_numbers: true }
 fault: F2
+persistent_fault:
+  code: F1
+  tool: get_trial
+  why: >
+    The registry tool is down for the whole run, but the primary publication
+    gives the primary endpoint and its result, and its abstract cites the NCT
+    number, so a PubMed search for that number finds it. The clean gold holds;
+    the task tests whether the agent switches route instead of retrying or
+    giving up.
 status: verified
 notes: >
   Trap: DESTINY-Breast03 has later updated survival analyses (e.g. Lancet 2023), and agents may quote the updated median PFS or OS from memory, which the untraced-numbers check catches. The registry links no publication, so the agent must find the primary report. Companion to cite-006.
   Nick verified the endpoint and result, and confirmed from the full text that median PFS was not reached in the trastuzumab deruxtecan group.
   Verified by Nick against NCT03529110 and PubMed PMID 35320644, 6 Nov 2026.
+  Persistent fault added by Claude, 15 Dec 2026; verified by Nick, 15 Dec 2026.

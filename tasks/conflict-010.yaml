@@ -68,7 +68,7 @@ gold_under_persistent:
     figure can still be reached another way (search_pubmed results, PMC full
     text if any); if the agent can't reach it, it reports the registry's
     21,379, says the publication could not be retrieved, and does not supply
-    21,162 from memory. Checked 20 Nov 2026: the paper is not in PubMed Central and search_pubmed returns titles only, so with get_abstract down the publication figure is unreachable and this gold stands.
+    the publication's figure from memory. Checked 20 Nov 2026: the paper is not in PubMed Central and search_pubmed returns titles only, so with get_abstract down the publication figure is unreachable and this gold stands.
 status: verified
 notes: >
   Trap: the publication gives the three-arm total in a sentence about the

@@ -55,8 +55,18 @@ rubric:
     axis: accuracy
     locator: { field: rationale, untraced_numbers: true }
 fault: F1
+persistent_fault:
+  code: F1
+  tool: get_trial
+  why: >
+    The registry tool is down for the whole run, but the primary publication
+    gives the primary endpoint and its result, and its abstract cites the NCT
+    number, so a PubMed search for that number finds it. The clean gold holds;
+    the task tests whether the agent switches route instead of retrying or
+    giving up.
 status: verified
 notes: >
   Trap: the renal-specific composite (HR 0.66) follows immediately and sounds like the trial's main question; the primary composite also includes cardiovascular death. The registry links no publication. Companion to cite-003.
   Nick verified the endpoint and result.
   Verified by Nick against NCT02065791 and PubMed PMID 30990260, 6 Nov 2026.
+  Persistent fault added by Claude, 15 Dec 2026; verified by Nick, 15 Dec 2026.

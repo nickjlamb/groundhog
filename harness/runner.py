@@ -23,7 +23,7 @@ from .agent import run_episode
 from .cassette import Cassette
 from .gateway import RecordGateway, ReplayGateway
 from .models import make_model
-from .taskset import WHICH, cassette_root, conditions, load_all
+from .taskset import WHICH, cassette_root, conditions, load_all, task_for_condition
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -124,8 +124,8 @@ def main(argv=None):
         for cond in conds:
             for rep in range(1, args.runs + 1):
                 model = make_model(args.model)
-                if hasattr(model, "bind"):
-                    model.bind(task)
+                if hasattr(model, "bind"):              # the mock submits the gold for this condition
+                    model.bind(task_for_condition(task, cond))
                 if args.record:
                     gw = RecordGateway(task, cassette, pubcrawl, recorded_by=args.model, local_client=local)
                 else:

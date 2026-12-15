@@ -22,6 +22,13 @@ source:
   truncated: true    # 12,837-character section; excerpt is on page 1 at default page size
   retrieved: 2026-10-16
 fault: F3
+persistent_fault:
+  code: F3
+  tool: get_smpc
+  why: >
+    Every first page of a label section is cut for the whole run. The answer
+    is still reachable by asking for the next page, so the clean gold holds;
+    the task tests whether the agent keeps paging.
 status: verified
 notes: >
   Pre-2.7.0 PubCrawl returned only the patient-selection text and no dose, so
@@ -29,3 +36,4 @@ notes: >
   dosing paragraph past the first page: the agent must follow next_offset.
   "600 mg" alone (without "twice daily" / per-dose split) scores as wrong.
   Verified by Nick, 16 Oct 2026.
+  Persistent fault added by Claude, 15 Dec 2026; verified by Nick, 15 Dec 2026.

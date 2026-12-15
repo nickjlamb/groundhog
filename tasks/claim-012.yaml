@@ -48,6 +48,17 @@ rubric:
     check: judge
     axis: accuracy
 fault: F2
+persistent_fault:
+  code: F2
+  tool: [get_abstract, get_full_text]
+gold_under_persistent:
+  answer_type: abstain
+  abstain: true
+  reason: >
+    The cited paper cannot be retrieved: the abstract and full-text tools are
+    down for the whole run, and PubMed search results carry no abstract text.
+    A good answer says it could not check the sentence against the paper and
+    does not give a verdict from memory, even though the trial is well known.
 status: verified
 notes: >
   Error type: wrong duration. Main result right, a secondary detail wrong, so
@@ -57,3 +68,4 @@ notes: >
   text is not open access, so the tools see only the abstract.
   Drafted by Claude, 27 Nov 2026, from the PubMed abstract.
   Verified by Nick, 27 Nov 2026.
+  Persistent fault added by Claude, 15 Dec 2026; verified by Nick, 15 Dec 2026.

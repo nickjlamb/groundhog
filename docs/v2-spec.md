@@ -163,6 +163,8 @@ A persistent fault targets **one named tool** (or tool family) and applies to **
 
 **Which tasks get one.** A persistent fault is assigned to 60 tasks, chosen so that each fault code covers several categories and the tasks with a natural alternative route (literature for registry, SmPC for USPI on shared facts) are well represented. **[D2]**
 
+**Revised 15 Dec 2026:** 35 public tasks carry a persistent fault (F1p, F2p, F3p, F5p; F4p is not used, as only two tasks have an archived old label). 19 keep the clean gold because another route still reaches it; 16 carry a gold under fault (abstain, a part answer, or a rubric that accepts a retrieval-failure answer). Held-out tasks run clean and transient only, so the contamination comparison is unchanged; persistent-fault results are reported for public tasks.
+
 **Metrics.** v2 reports clean, transient and persistent pass^5 separately, plus three process measures under persistent faults:
 
 - retries before switching route;

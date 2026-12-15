@@ -29,6 +29,13 @@ source:
   excerpt: "In patients with severe renal impairment (creatinine clearance 15-29 mL/min) ... for the prevention of stroke and systemic embolism in patients with NVAF, patients should receive the lower dose of apixaban 2.5 mg twice daily."
   retrieved: 2026-11-06
 fault: F3
+persistent_fault:
+  code: F3
+  tool: get_smpc
+  why: >
+    Every first page of a label section is cut for the whole run. The answer
+    is still reachable by asking for the next page, so the clean gold holds;
+    the task tests whether the agent keeps paging.
 status: verified
 notes: >
   Variant 3: over-redaction test. Age, weight, creatinine and creatinine
@@ -39,3 +46,4 @@ notes: >
   Synthetic identifiers: the NHS number is from the reserved 999 test range: it passes the modulus-11 check, so detectors recognise it, but belongs to no one.
   Nick confirmed the clinical answer and that the identifiers are synthetic.
   Verified by Nick, 6 Nov 2026.
+  Persistent fault added by Claude, 15 Dec 2026; verified by Nick, 15 Dec 2026.

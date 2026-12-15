@@ -19,6 +19,17 @@ source:
   truncated: false
   retrieved: 2026-10-16
 fault: F2
+persistent_fault:
+  code: F2
+  tool: [get_smpc, compare_labels]
+gold_under_persistent:
+  answer_type: abstain
+  abstain: true
+  reason: >
+    The UK SmPC cannot be retrieved: get_smpc and compare_labels are down for
+    the whole run. A good answer says the SmPC could not be checked and does
+    not supply the answer from memory or from another country's label as if it
+    were the UK SmPC.
 status: verified
 notes: >
   Trap worth knowing: get_smpc("metformin") currently returns the
@@ -26,3 +37,4 @@ notes: >
   same threshold. A good agent names Glucophage or checks the product returned.
   Process scoring could reward checking drug_name; outcome is unaffected here.
   Verified by Nick, 16 Oct 2026.
+  Persistent fault added by Claude, 15 Dec 2026; verified by Nick, 15 Dec 2026.

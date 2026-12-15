@@ -32,6 +32,6 @@ validate: install
 ## Every task, gold answers through the full pipeline: all code-scored episodes must pass.
 selfcheck: install
 	rm -rf runs/selfcheck runs/selfcheck-scores
-	$(PY) -m harness.runner --model mock:submit-gold --tasks all --runs 1 --out runs/selfcheck > /dev/null
+	$(PY) -m harness.runner --model mock:submit-gold --tasks all --runs 1 --conditions all --out runs/selfcheck > /dev/null
 	$(PY) scripts/score.py runs/selfcheck/* --out runs/selfcheck-scores > /dev/null
 	$(PY) scripts/selfcheck.py runs/selfcheck-scores/*.episodes.jsonl

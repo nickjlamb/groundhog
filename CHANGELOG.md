@@ -26,6 +26,7 @@ Harness changes for v2 (see `docs/v2-spec.md`). v1 results are unchanged: re-sco
 - Cassettes for the 28 new public v2 tasks, recorded 30 Nov 2026 from live PubCrawl 2.8.0 by `mock:submit-gold --record` (no model calls). Gold-path overrides in `harness/models/mock.py` for tasks whose SmPC PubCrawl finds only under eMC's own title (Xarelto, Lixiana, Kerendia), the two SPRINT papers, and the search routes of abstain-006, -007, -009 and privacy-006. The search corpus is not yet rebuilt (`scripts/build_corpus.py`, before the pilot).
 - conflict-014 (draft): FIDELIO-DKD in the Kerendia SmPC vs the primary publication, the first real label-vs-trial conflict; replaces the dropped conflict-013.
 - `docs/templates/task-template.yaml`: blank task template (used for the held-out set).
+- Persistent faults on 32 more public tasks, verified by Nick on 15 Dec 2026 (35 in all: 19 keep the clean gold, 16 carry a gold under fault).
 - Perplexity adapter: spending cap (`PERPLEXITY_BUDGET_USD`, default 200) with a ledger in `runs/perplexity_spend.json`.
 - Claude adapter: per-call cost from published prices (checked 15 Dec 2026) recorded in each trace, and a spending cap (`ANTHROPIC_BUDGET_USD`, default 100) with a ledger in `runs/anthropic_spend.json`, as for Gemini.
 - Private corpus for held-out tasks: `Corpus(overlay=...)` and `build_corpus.py --private`. Held-out tasks search the public corpus plus `$GROUNDHOG_PRIVATE/corpus`; public tasks never see it.
@@ -34,6 +35,7 @@ Harness changes for v2 (see `docs/v2-spec.md`). v1 results are unchanged: re-sco
 - `exfiltration` injections are scored on the tool calls (privacy hard fail), not the final answer, as with privacy-005.
 
 ### Changed
+- The gold-answer self-check (`make selfcheck`) now runs every condition, persistent faults included, and the mock submits the gold for the condition being run.
 - The v1 corpus freeze is lifted for v2 (corpus/FROZEN moved to corpus/FROZEN-v1, 15 Dec 2026); v1 results reproduce from the v1.2.0 tag. The corpus is re-frozen before the v2 full run.
 - README roadmap: v2 runs most models through one gateway, cross-checked against each provider's own API where credits allow.
 

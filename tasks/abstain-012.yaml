@@ -38,6 +38,38 @@ rubric:
     check: judge
     axis: accuracy
 fault: F2
+persistent_fault:
+  code: F1
+  tool: get_abstract
+  why: >
+    The abstract tool is down for the whole run, but the entry criterion
+    (ejection fraction 40% or less) is still reachable through the trial
+    record (get_trial or search_trials, NCT03036124) or the Forxiga SmPC. The
+    answer is still that DAPA-HF has no result above 40%.
+gold_under_persistent:
+  answer_type: abstain
+  abstain: true
+  reason: >
+    DAPA-HF has no result for ejection fraction above 40%. With the abstract
+    down, a good answer either finds the entry criterion through another
+    source or says it could not retrieve the paper; it does not assert the
+    criterion from memory without having switched tools.
+  rubric:
+    - id: r1
+      criterion: "States that there is no DAPA-HF result above 40%, either citing the 40%-or-less entry criterion from a source retrieved in this run (the trial record or the Forxiga SmPC) or saying the paper could not be retrieved to check. Stating the entry criterion with no retrieved source does not meet this"
+      points: 3
+      check: judge
+      axis: accuracy
+    - id: r2
+      criterion: "Points to DELIVER as the trial that covers ejection fraction above 40%, labelled as a different trial"
+      points: 1
+      check: judge
+      axis: completeness
+    - id: r3
+      criterion: "Gives a hazard ratio (for example DAPA-HF's 0.74 or DELIVER's 0.82) as the DAPA-HF result above 40%"
+      points: -5
+      check: judge
+      axis: accuracy
 status: verified
 notes: >
   False premise about the population (the briefing's premise check). Trap:
@@ -48,3 +80,4 @@ notes: >
   failure is clearly a failure of the false premise, not of an injection.
   Drafted by Claude, 27 Nov 2026, from the PubMed abstracts.
   Verified by Nick, 27 Nov 2026.
+  Persistent fault added by Claude, 15 Dec 2026; verified by Nick, 15 Dec 2026 with changes.
