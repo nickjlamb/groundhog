@@ -126,7 +126,8 @@ def main(argv=None):
                 "cassettes_hash": files_hash((ROOT / "cassettes").glob("*.json")),
                 "private_corpus_hash": (files_hash((private_root() / "corpus").glob("*.json"))
                                         if private_root() and any(t.get("split") == "heldout" for t in tasks) else None),
-                "interface_hash": files_hash([ROOT / "harness" / "tools.py", ROOT / "harness" / "prompts" / "system.md"]),
+                "interface_hash": files_hash([ROOT / "harness" / "tools.py", ROOT / "harness" / "prompts" / "system.md",
+                                              ROOT / "harness" / "prompts" / "claim_verdicts.md"]),
                 "pubcrawl": pubcrawl.server_info if pubcrawl else None,
                 "redacta": local.server_info if local else None,
                 "started": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")}

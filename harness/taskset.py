@@ -16,6 +16,17 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC_TASKS = ROOT / "tasks"
+CLAIM_VERDICTS = (ROOT / "harness" / "prompts" / "claim_verdicts.md").read_text().strip()
+
+
+def agent_prompt(task: dict) -> str:
+    """The question as the agent sees it. Claim-checking questions carry the same
+    verdict definitions the human annotator was given (v2 decision D11, 16 Dec 2026);
+    task files keep the question alone."""
+    p = task["prompt"].rstrip()
+    if task.get("category") == "claim_checking":
+        p += "\n\n" + CLAIM_VERDICTS
+    return p
 PUBLIC_CASSETTES = ROOT / "cassettes"
 WHICH = ("both", "clean", "fault", "persistent", "all")
 

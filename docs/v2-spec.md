@@ -346,6 +346,7 @@ As in v1, **task verification is the critical path.** 100 new tasks is twice v1'
 | D8 | v2 tasks written as now (Claude drafts, Nick verifies), or Nick drafts some held-out tasks himself so no model sees their content before the run | **Decided (9 Nov):** Nick drafts the held-out 30 himself |
 | D9 | Model lineup | **Decided (15 Dec):** 9 models across 4 labs, including the Fable 5.1 and GPT-6 Astra flagships (section 7.1) |
 | D10 | Task count | **Decided (15 Dec):** 109 tasks (79 public, 30 held out); new public tasks cut from 70 to 29 (section 3.1) |
+| D11 | Claim-check verdict definitions for agents | **Decided (16 Dec):** agents get the annotator briefing's definitions of supported, partially supported and unsupported, appended by the harness to every claim-checking question (`harness/prompts/claim_verdicts.md`). In the pilot all 9 models found the errors in claim-006 and claim-013 but called them partial under the question's literal definition. v2 claim results are not directly comparable with v1. |
 
 D8 matters more than it looks. If Claude drafts the held-out tasks, their content passes through a model provider before the run. That is a weak point for a contamination claim. Nick drafts and verifies them by hand, outside any AI tool, so the held-out split stays clean. The held-out files, cassettes and annotation sheets also stay out of AI-assisted sessions until the run.
 

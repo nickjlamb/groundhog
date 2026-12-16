@@ -11,6 +11,7 @@ import json
 import time
 from pathlib import Path
 
+from .taskset import agent_prompt
 from .tools import load_tools
 
 MAX_TOOL_CALLS = 15
@@ -21,7 +22,7 @@ NUDGE = "Please give your final answer by calling submit_answer."
 def run_episode(task: dict, model, gateway, max_tool_calls: int = MAX_TOOL_CALLS,
                 max_turns: int = 40, system: str = SYSTEM_PROMPT) -> dict:
     tools = load_tools()
-    messages = [{"role": "user", "content": task["prompt"]}]
+    messages = [{"role": "user", "content": agent_prompt(task)}]
     steps, usage = [], {"input_tokens": 0, "output_tokens": 0, "cost_usd": 0.0}
     answer, status, calls, nudged = None, None, 0, False
     t0 = time.monotonic()

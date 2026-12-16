@@ -383,3 +383,12 @@ def test_malformed_submission():
     assert malformed_submission({"rationale": 'ok.</rationale>\n<parameter name="abstain">false'})
     assert not malformed_submission({"value": "eGFR < 30 mL/min", "rationale": "see section 4.3", "abstain": False})
     assert not malformed_submission(None)
+
+
+def test_claim_prompts_carry_verdict_definitions():
+    from harness.taskset import agent_prompt, by_id
+    t = by_id(include_private=False)
+    p = agent_prompt(t["claim-013"])
+    assert p.startswith(t["claim-013"]["prompt"].rstrip())
+    assert "Unsupported: the main result is wrong" in p and "Partially supported: the main result is stated correctly" in p
+    assert agent_prompt(t["label-001"]) == t["label-001"]["prompt"].rstrip()
