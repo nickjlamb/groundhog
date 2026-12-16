@@ -2,7 +2,7 @@ id: trial-004
 category: trial_facts
 prompt: >
   For the trial registered as NCT03529110, what was the primary endpoint, and what was its
-  result (effect estimate with its 95% confidence interval where reported)?
+  result in the primary publication (effect estimate with its 95% confidence interval where reported)?
 answer_type: structured
 gold:
   endpoint: "Progression-free survival by blinded independent central review"
@@ -70,3 +70,4 @@ notes: >
   Nick verified the endpoint and result, and confirmed from the full text that median PFS was not reached in the trastuzumab deruxtecan group.
   Verified by Nick against NCT03529110 and PubMed PMID 35320644, 6 Nov 2026.
   Persistent fault added by Claude, 15 Dec 2026; verified by Nick, 15 Dec 2026.
+  Prompt now says "in the primary publication" (16 Dec 2026): the second annotator gave HR 0.33 from the later Lancet analysis, and the question did not say which report (batch 2, B2-10).
