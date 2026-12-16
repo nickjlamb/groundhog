@@ -28,6 +28,7 @@ Harness changes for v2 (see `docs/v2-spec.md`). v1 results are unchanged: re-sco
 - `docs/templates/task-template.yaml`: blank task template (used for the held-out set).
 - Persistent faults on 32 more public tasks, verified by Nick on 15 Dec 2026 (35 in all: 19 keep the clean gold, 16 carry a gold under fault).
 - Perplexity adapter: spending cap (`PERPLEXITY_BUDGET_USD`, default 200) with a ledger in `runs/perplexity_spend.json`.
+- `scripts/pilot_v2.sh`: the v2 pilot (20 public tasks x 9 models, every condition, 1 run; resumable; spending caps).
 - Claude adapter: per-call cost from published prices (checked 15 Dec 2026) recorded in each trace, and a spending cap (`ANTHROPIC_BUDGET_USD`, default 100) with a ledger in `runs/anthropic_spend.json`, as for Gemini.
 - Private corpus for held-out tasks: `Corpus(overlay=...)` and `build_corpus.py --private`. Held-out tasks search the public corpus plus `$GROUNDHOG_PRIVATE/corpus`; public tasks never see it.
 - Tasks can carry their own recording route (`source.gold_calls`), so held-out routes stay in the private files.

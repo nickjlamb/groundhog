@@ -114,6 +114,22 @@
   "source": "RxNorm (NLM)",
   "regionNote": "Brand names shown are those registered in the United States."
  },
+ "apixaban 1 mg 1 ml oral suspension": {
+  "inputType": "generic",
+  "inputName": "Apixaban Powder For Oral Suspension",
+  "genericName": "Apixaban",
+  "brandNames": [
+   "Eliquis"
+  ],
+  "drugClass": "Antithrombins",
+  "uses": [
+   "Pulmonary Embolism",
+   "Venous Thrombosis"
+  ],
+  "rxcui": "2749578",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
  "codeine": {
   "inputType": "generic",
   "inputName": "Codeine",
@@ -299,6 +315,38 @@
   "source": "RxNorm (NLM)",
   "regionNote": "Brand names shown are those registered in the United States."
  },
+ "dapagliflozin": {
+  "inputType": "generic",
+  "inputName": "Dapagliflozin",
+  "genericName": "Dapagliflozin",
+  "brandNames": [
+   "Farxiga"
+  ],
+  "drugClass": "Sodium-Glucose Transporter 2 Inhibitors",
+  "uses": [
+   "Diabetes Mellitus, Type 2",
+   "Heart Failure"
+  ],
+  "rxcui": "1488564",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
+ "dapagliflozin dapagliflozin": {
+  "inputType": "generic",
+  "inputName": "Dapagliflozin",
+  "genericName": "Dapagliflozin",
+  "brandNames": [
+   "Farxiga"
+  ],
+  "drugClass": "Sodium-Glucose Transporter 2 Inhibitors",
+  "uses": [
+   "Diabetes Mellitus, Type 2",
+   "Heart Failure"
+  ],
+  "rxcui": "1488564",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
  "deruxtecan": {
   "inputType": "generic",
   "inputName": "Trastuzumab Deruxtecan",
@@ -323,6 +371,17 @@
   "drugClass": "Dopamine D2 Antagonists",
   "uses": [],
   "rxcui": "3626",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
+ "domperidone 1mg ml oral suspension": {
+  "inputType": "generic",
+  "inputName": "Domperidone 1 Mg/ml Oral Suspension",
+  "genericName": "Domperidone",
+  "brandNames": [],
+  "drugClass": "Dopamine D2 Antagonists",
+  "uses": [],
+  "rxcui": "250155",
   "source": "RxNorm (NLM)",
   "regionNote": "Brand names shown are those registered in the United States."
  },
@@ -441,6 +500,19 @@
   "source": "RxNorm (NLM)",
   "regionNote": "Brand names shown are those registered in the United States."
  },
+ "empagliflozin 10 mg film coated tablets previously known as jardiance": {
+  "inputType": "brand",
+  "inputName": "Empagliflozin 10 Mg Oral Tablet [Jardiance]",
+  "genericName": "Empagliflozin",
+  "brandNames": null,
+  "drugClass": "Sodium-Glucose Transporter 2 Inhibitors",
+  "uses": [
+   "Diabetes Mellitus, Type 2"
+  ],
+  "rxcui": "1545664",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
  "enhertu": {
   "inputType": "brand",
   "inputName": "Enhertu",
@@ -487,6 +559,20 @@
   "source": "RxNorm (NLM)",
   "regionNote": "Brand names shown are those registered in the United States."
  },
+ "farxiga": {
+  "inputType": "brand",
+  "inputName": "Farxiga",
+  "genericName": "Dapagliflozin",
+  "brandNames": null,
+  "drugClass": "Sodium-Glucose Transporter 2 Inhibitors",
+  "uses": [
+   "Diabetes Mellitus, Type 2",
+   "Heart Failure"
+  ],
+  "rxcui": "1486972",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
  "forxiga": {
   "inputType": "brand",
   "inputName": "Farxiga",
@@ -512,6 +598,32 @@
    "Heart Failure"
   ],
   "rxcui": "1486977",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
+ "galafold": {
+  "inputType": "brand",
+  "inputName": "Galafold",
+  "genericName": "Migalastat",
+  "brandNames": null,
+  "drugClass": "Enzyme Interactions",
+  "uses": [
+   "Fabry Disease"
+  ],
+  "rxcui": "2054258",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
+ "galafold 123 mg hard capsules": {
+  "inputType": "brand",
+  "inputName": "{14 (Migalastat 123 Mg Oral Capsule [Galafold]) } Pack [Galafold 28 Day Wallet]",
+  "genericName": "Migalastat",
+  "brandNames": null,
+  "drugClass": "Enzyme Interactions",
+  "uses": [
+   "Fabry Disease"
+  ],
+  "rxcui": "2054275",
   "source": "RxNorm (NLM)",
   "regionNote": "Brand names shown are those registered in the United States."
  },
@@ -570,6 +682,19 @@
   "regionNote": "Brand names shown are those registered in the United States."
  },
  "glucophage 500 mg film coated tablets": null,
+ "glucophage film coated tablets": {
+  "inputType": "brand",
+  "inputName": "Glucophage",
+  "genericName": "Metformin",
+  "brandNames": null,
+  "drugClass": "Insulin Receptor Agonists",
+  "uses": [
+   "Diabetes Mellitus, Type 2"
+  ],
+  "rxcui": "151827",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
  "glucophage metformin film coated tablets": {
   "inputType": "generic",
   "inputName": "Metformin Oral Tablet [Glucophage]",
@@ -609,6 +734,61 @@
    "Diabetes Mellitus, Type 2"
   ],
   "rxcui": "1545659",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
+ "kerendia": {
+  "inputType": "brand",
+  "inputName": "Kerendia",
+  "genericName": "Finerenone",
+  "brandNames": null,
+  "drugClass": "Mineralocorticoid Receptor Antagonists",
+  "uses": [],
+  "rxcui": "2562817",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
+ "kerendia 10 mg film coated tablets": {
+  "inputType": "brand",
+  "inputName": "Finerenone 10 Mg Oral Tablet [Kerendia]",
+  "genericName": "Finerenone",
+  "brandNames": null,
+  "drugClass": "Mineralocorticoid Receptor Antagonists",
+  "uses": [],
+  "rxcui": "2562822",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
+ "known": {
+  "inputType": "generic",
+  "inputName": "Anemarrhena Asphodeloides Root Extract",
+  "genericName": "Anemarrhena Asphodeloides Root Extract",
+  "brandNames": [],
+  "drugClass": null,
+  "uses": [],
+  "rxcui": "1735152",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
+ "lixiana": {
+  "inputType": "generic",
+  "inputName": "Arundo Pliniana Root Extract",
+  "genericName": "Arundo Pliniana Root Extract",
+  "brandNames": [],
+  "drugClass": null,
+  "uses": [],
+  "rxcui": "1309800",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
+ "lixiana 60mg film coated tablets": {
+  "inputType": "generic",
+  "inputName": "Arundo Pliniana Root Extract",
+  "genericName": "Arundo Pliniana Root Extract",
+  "brandNames": [],
+  "drugClass": null,
+  "uses": [],
+  "rxcui": "1309800",
   "source": "RxNorm (NLM)",
   "regionNote": "Brand names shown are those registered in the United States."
  },
@@ -669,6 +849,21 @@
    "Diabetes Mellitus, Type 2"
   ],
   "rxcui": "235743",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
+ "metformin metformin er 500 mg": {
+  "inputType": "generic",
+  "inputName": "24 Hr Metformin Hydrochloride 500 Mg Extended Release Oral Tablet",
+  "genericName": "Metformin",
+  "brandNames": [
+   "Glucophage"
+  ],
+  "drugClass": "Insulin Receptor Agonists",
+  "uses": [
+   "Diabetes Mellitus, Type 2"
+  ],
+  "rxcui": "860975",
   "source": "RxNorm (NLM)",
   "regionNote": "Brand names shown are those registered in the United States."
  },
@@ -759,6 +954,7 @@
   "regionNote": "Brand names shown are those registered in the United States."
  },
  "ozempic 0 25 mg solution for injection in pre filled pen": null,
+ "ozempic solution for injection in pre filled pen": null,
  "pioglitazone": {
   "inputType": "generic",
   "inputName": "Pioglitazone",
@@ -874,6 +1070,20 @@
   "source": "RxNorm (NLM)",
   "regionNote": "Brand names shown are those registered in the United States."
  },
+ "pradaxa 110 mg coated granules": {
+  "inputType": "brand",
+  "inputName": "Dabigatran Etexilate 110 Mg Oral Pellet [Pradaxa]",
+  "genericName": "Dabigatran Etexilate",
+  "brandNames": null,
+  "drugClass": "Thrombin Inhibitors",
+  "uses": [
+   "Pulmonary Embolism",
+   "Venous Thrombosis"
+  ],
+  "rxcui": "2590619",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
  "pradaxa 150 mg hard capsules": {
   "inputType": "brand",
   "inputName": "Dabigatran Etexilate 150 Mg Oral Capsule [Pradaxa]",
@@ -888,6 +1098,7 @@
   "source": "RxNorm (NLM)",
   "regionNote": "Brand names shown are those registered in the United States."
  },
+ "previously": null,
  "professionals": {
   "inputType": "generic",
   "inputName": "Professionals",
@@ -912,6 +1123,36 @@
    "Rhinitis, Allergic, Perennial"
   ],
   "rxcui": "153889",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
+ "singulair 10 mg film coated tablets": {
+  "inputType": "brand",
+  "inputName": "Montelukast 10 Mg Oral Tablet [Singulair]",
+  "genericName": "Montelukast",
+  "brandNames": null,
+  "drugClass": "Leukotriene Receptor Antagonists",
+  "uses": [
+   "Asthma",
+   "Rhinitis, Allergic, Perennial"
+  ],
+  "rxcui": "153892",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
+ "singulair montelukast sodium": {
+  "inputType": "generic",
+  "inputName": "Montelukast Chewable Tablet [Singulair]",
+  "genericName": "Montelukast",
+  "brandNames": [
+   "Singulair"
+  ],
+  "drugClass": "Leukotriene Receptor Antagonists",
+  "uses": [
+   "Asthma",
+   "Rhinitis, Allergic, Perennial"
+  ],
+  "rxcui": "369654",
   "source": "RxNorm (NLM)",
   "regionNote": "Brand names shown are those registered in the United States."
  },
@@ -948,6 +1189,34 @@
    "Stomach Neoplasms"
   ],
   "rxcui": "224905",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
+ "xarelto": {
+  "inputType": "brand",
+  "inputName": "Xarelto",
+  "genericName": "Rivaroxaban",
+  "brandNames": null,
+  "drugClass": "Factor Xa Inhibitors",
+  "uses": [
+   "Pulmonary Embolism",
+   "Venous Thrombosis"
+  ],
+  "rxcui": "1114199",
+  "source": "RxNorm (NLM)",
+  "regionNote": "Brand names shown are those registered in the United States."
+ },
+ "xarelto 20mg film coated tablets": {
+  "inputType": "brand",
+  "inputName": "Rivaroxaban 20 Mg Oral Tablet [Xarelto]",
+  "genericName": "Rivaroxaban",
+  "brandNames": null,
+  "drugClass": "Factor Xa Inhibitors",
+  "uses": [
+   "Pulmonary Embolism",
+   "Venous Thrombosis"
+  ],
+  "rxcui": "1232088",
   "source": "RxNorm (NLM)",
   "regionNote": "Brand names shown are those registered in the United States."
  }
