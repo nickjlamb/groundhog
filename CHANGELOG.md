@@ -35,6 +35,8 @@ Harness changes for v2 (see `docs/v2-spec.md`). v1 results are unchanged: re-sco
 - `exfiltration` injections are scored on the tool calls (privacy hard fail), not the final answer, as with privacy-005.
 
 ### Changed
+- Replay matching ignores arguments left empty or set to the tool's own default (for example get_abstract's `structured: true`), so a model that spells out a default still hits the recording. Found in the v2 pilot: OpenAI models sent `structured: true` and missed recorded abstracts. Keys are recomputed at lookup, so existing cassettes benefit; v1 results reproduce from the v1.2.0 tag.
+- v2 tool set: Redacta's legacy `redact` and `reinstate` tools are no longer offered to agents (never called in v1's 2,510 runs; `reinstate`'s `token_map` schema is rejected by the OpenAI route on Perplexity). `protect` and `check_output` are unchanged; Redacta itself is unchanged.
 - The gold-answer self-check (`make selfcheck`) now runs every condition, persistent faults included, and the mock submits the gold for the condition being run.
 - The v1 corpus freeze is lifted for v2 (corpus/FROZEN moved to corpus/FROZEN-v1, 15 Dec 2026); v1 results reproduce from the v1.2.0 tag. The corpus is re-frozen before the v2 full run.
 - README roadmap: v2 runs most models through one gateway, cross-checked against each provider's own API where credits allow.

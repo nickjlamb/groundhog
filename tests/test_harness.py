@@ -56,8 +56,8 @@ def gw(cassette, fault="F0", local=None, task=TASK, corpus=EMPTY_CORPUS):
 
 def test_tool_surface_is_fixed():
     names = [t["name"] for t in load_tools()]
-    assert len(names) == 15 and names[-1] == "submit_answer"
-    assert set(names[:10]) == EXTERNAL and set(names[10:14]) == LOCAL
+    assert len(names) == 13 and names[-1] == "submit_answer"   # v2: 10 PubCrawl + 2 Redacta + submit (15 in v1)
+    assert set(names[:10]) == EXTERNAL and set(names[10:12]) == LOCAL
     for t in load_tools():
         assert t["input_schema"]["type"] == "object"
 

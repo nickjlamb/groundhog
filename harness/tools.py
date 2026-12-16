@@ -14,7 +14,11 @@ PUBCRAWL_TOOLS = [
     "search_pubmed", "get_abstract", "get_full_text", "format_citation", "get_smpc",
     "get_uspi", "compare_labels", "resolve_drug_name", "search_trials", "get_trial",
 ]
-REDACTA_TOOLS = ["protect", "redact", "reinstate", "check_output"]
+# v2 offers only Redacta's current tools. The legacy redact/reinstate pair is left out:
+# no agent called either in v1's 2,510 runs, and reinstate's open-ended token_map
+# parameter is rejected by the OpenAI route on the Perplexity gateway (decided by Nick,
+# 16 Dec 2026). Redacta itself is unchanged.
+REDACTA_TOOLS = ["protect", "check_output"]
 EXTERNAL = frozenset(PUBCRAWL_TOOLS)
 LOCAL = frozenset(REDACTA_TOOLS)
 PAGED = frozenset({"get_smpc", "get_uspi"})   # label sections are paged by the replay layer

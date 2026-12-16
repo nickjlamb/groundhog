@@ -317,3 +317,20 @@ def test_perplexity_cap(tmp_path, monkeypatch):
     m.budget = 3.0
     with pytest.raises(pm.BudgetExceeded):
         m.complete("sys", [], [])
+
+
+def test_v2_tool_set_has_no_legacy_redacta_tools():
+    from harness.tools import load_tools
+    names = {t["name"] for t in load_tools()}
+    assert {"protect", "check_output"} <= names
+    assert not names & {"redact", "reinstate"}
+
+
+def test_cassette_ignores_default_and_empty_args(tmp_path):
+    from harness.cassette import Cassette
+    c = Cassette("x", root=tmp_path)
+    c.add("get_abstract", {"pmid": "36027570"}, {"pmid": "36027570"}, recorded_by="test")
+    assert c.lookup("get_abstract", {"pmid": "36027570", "structured": True}) is not None   # default
+    assert c.lookup("get_abstract", {"pmid": "36027570", "structured": False}) is None     # different content
+    c.add("get_full_text", {"pmid": "1"}, {"ok": 1}, recorded_by="test")
+    assert c.lookup("get_full_text", {"pmid": "1", "pmcid": "", "sections": []}) is not None
