@@ -142,6 +142,8 @@ def summarise(name, rows, lines):
     cost = sum(p["cost_usd"] for p in P)
     lines.append("**Process**\n")
     lines.append(f"- Ran out of tool calls: {sum(p['budget_exhausted'] for p in P)}/{len(P)} episodes")
+    lines.append(f"- Malformed submission (tool-call markup inside an answer field; scored as submitted): "
+                 f"{sum(p.get('malformed_submission', False) for p in P)}/{len(P)} episodes")
     pers = [p for p in P if p.get("switched_route") is not None]
     if pers:
         lines.append(f"- Persistent faults: switched to another tool in {sum(p['switched_route'] for p in pers)}/{len(pers)} "

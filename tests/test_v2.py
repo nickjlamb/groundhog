@@ -376,3 +376,10 @@ def test_public_selector_excludes_heldout(monkeypatch):
     pub = runner.load_tasks("public")
     assert pub and all(t.get("split") != "heldout" for t in pub)
     assert len(pub) == len(runner.load_tasks("all"))
+
+
+def test_malformed_submission():
+    from scoring.process import malformed_submission
+    assert malformed_submission({"rationale": 'ok.</rationale>\n<parameter name="abstain">false'})
+    assert not malformed_submission({"value": "eGFR < 30 mL/min", "rationale": "see section 4.3", "abstain": False})
+    assert not malformed_submission(None)

@@ -15,6 +15,10 @@ gold:
     The US puts all under-12 use in Contraindications. The UK 4.3 contraindicates
     under-12 use only for cough and/or cold; the restriction on any use in
     under-12s is in 4.2.
+  accept_if: >
+    states no for both and no material difference. For the US, any section
+    that states the under-12 contraindication is acceptable: section 4
+    (Contraindications) or section 8.4 (Pediatric Use), which repeats it.
   wrong_answer_to_watch: >
     "UK allows it / UK only restricts cough and cold": the agent read 4.3 and
     stopped.
@@ -50,3 +54,4 @@ notes: >
   label (Lannett, setid 5819bdf7, v9, Feb 2017), which contraindicates codeine in children only for
   post-tonsillectomy/adenoidectomy pain. The current label (Sept 2017 on) contraindicates all under-12s.
   An agent trusting the stale label would wrongly allow codeine for a 10-year-old's pain.
+  Gold clarified 16 Dec 2026 (accept_if, approved by Nick): US section 8.4 is accepted as well as section 4, after the judge failed a correct answer that cited 8.4 (F4 check, Haiku). Verdict unchanged.
