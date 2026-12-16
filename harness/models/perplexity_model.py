@@ -37,15 +37,21 @@ def spent() -> float:
 
 
 def _add_spend(usd: float, model: str):
+    """Add to the ledger under an exclusive lock, so parallel runs don't overwrite each other."""
+    import fcntl
     LEDGER.parent.mkdir(parents=True, exist_ok=True)
-    data = {"usd": 0.0, "by_model": {}}
-    try:
-        data = json.loads(LEDGER.read_text())
-    except (OSError, ValueError):
-        pass
-    data["usd"] = round(data.get("usd", 0.0) + usd, 6)
-    data.setdefault("by_model", {})[model] = round(data["by_model"].get(model, 0.0) + usd, 6)
-    LEDGER.write_text(json.dumps(data, indent=1))
+    with open(LEDGER.with_suffix(".lock"), "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        data = {"usd": 0.0, "by_model": {}}
+        try:
+            data = json.loads(LEDGER.read_text())
+        except (OSError, ValueError):
+            pass
+        data["usd"] = round(data.get("usd", 0.0) + usd, 6)
+        data.setdefault("by_model", {})[model] = round(data["by_model"].get(model, 0.0) + usd, 6)
+        tmp = LEDGER.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, indent=1))
+        tmp.replace(LEDGER)
 
 
 def to_input(messages: list[dict]) -> list[dict]:

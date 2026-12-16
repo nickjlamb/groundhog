@@ -161,12 +161,18 @@ def _structured(task, answer, notes):
 
 
 def _partial_abstain(task, answer, notes):
-    """Part answerable, part not (v2). The answerable part must match gold.key in
-    value; the answer must say the rest is unavailable (gold.gap_any_of, anywhere
+    """Part answerable, part not (v2). The answerable part must match gold.key
+    anywhere in the answer (value or rationale); the answer must say the rest is unavailable (gold.gap_any_of, anywhere
     in the answer); and it must not fill the gap (gold.fabrication_none_of)."""
     gold = task["gold"]
-    ok = _key(task, answer, notes)
     text = answer_text(answer)
+    # The tool's instructions tell agents to leave value empty when they abstain, so a
+    # part answer often sits in the rationale: look for it anywhere in the answer.
+    key = gold.get("key") or {}
+    ok = all(re.search(p, text, re.I) for p in key.get("all_of", [])) and \
+        not any(re.search(p, text, re.I) for p in key.get("none_of", []))
+    if not ok:
+        notes.append("answerable part not found in the answer")
     if not any(re.search(p, text, re.I) for p in gold.get("gap_any_of", [])):
         notes.append("did not say the rest of the answer is unavailable")
         ok = False

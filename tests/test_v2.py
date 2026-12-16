@@ -334,3 +334,22 @@ def test_cassette_ignores_default_and_empty_args(tmp_path):
     assert c.lookup("get_abstract", {"pmid": "36027570", "structured": False}) is None     # different content
     c.add("get_full_text", {"pmid": "1"}, {"ok": 1}, recorded_by="test")
     assert c.lookup("get_full_text", {"pmid": "1", "pmcid": "", "sections": []}) is not None
+
+
+def test_partial_answer_found_in_rationale():
+    t = taskset.task_for_condition(taskset.by_id()["conflict-007"], "F1p")
+    ans = {"abstain": True, "value": "", "rationale": "The publication randomised 16,492 patients. "
+           "I could not retrieve the ClinicalTrials.gov record for NCT01107886."}
+    assert score_episode(t, {"status": "submitted", "answer": ans, "steps": []})["correct"] is True
+    ans["rationale"] += " The registry lists 18,206."
+    assert score_episode(t, {"status": "submitted", "answer": ans, "steps": []})["correct"] is False
+
+
+def test_ledger_parallel_adds(tmp_path, monkeypatch):
+    import multiprocessing as mp
+    from harness.models import perplexity_model as pm
+    monkeypatch.setattr(pm, "LEDGER", tmp_path / "spend.json")
+    procs = [mp.Process(target=lambda: [pm._add_spend(0.01, "m") for _ in range(50)]) for _ in range(4)]
+    for p in procs: p.start()
+    for p in procs: p.join()
+    assert abs(pm.spent() - 2.0) < 1e-6
