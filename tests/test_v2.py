@@ -353,3 +353,26 @@ def test_ledger_parallel_adds(tmp_path, monkeypatch):
     for p in procs: p.start()
     for p in procs: p.join()
     assert abs(pm.spent() - 2.0) < 1e-6
+
+
+def test_heldout_traces_only_under_private(tmp_path, monkeypatch):
+    import pytest
+    from harness import runner
+    priv = tmp_path / "private"; priv.mkdir()
+    monkeypatch.setenv("GROUNDHOG_PRIVATE", str(priv))
+    ho = [{"id": "x-101", "split": "heldout"}]
+    with pytest.raises(SystemExit):
+        runner.heldout_ok(ho, tmp_path / "repo" / "runs" / "full")
+    runner.heldout_ok(ho, priv / "runs" / "full")           # allowed
+    runner.heldout_ok([{"id": "x-001"}], tmp_path / "runs")  # public: anywhere
+    monkeypatch.delenv("GROUNDHOG_PRIVATE")
+    with pytest.raises(SystemExit):
+        runner.heldout_ok(ho, priv / "runs")
+
+
+def test_public_selector_excludes_heldout(monkeypatch):
+    from harness import runner
+    monkeypatch.delenv("GROUNDHOG_PRIVATE", raising=False)
+    pub = runner.load_tasks("public")
+    assert pub and all(t.get("split") != "heldout" for t in pub)
+    assert len(pub) == len(runner.load_tasks("all"))

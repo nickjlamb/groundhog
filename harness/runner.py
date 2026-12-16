@@ -23,7 +23,7 @@ from .agent import run_episode
 from .cassette import Cassette
 from .gateway import RecordGateway, ReplayGateway
 from .models import make_model
-from .taskset import WHICH, cassette_root, conditions, load_all, task_for_condition
+from .taskset import WHICH, cassette_root, conditions, load_all, private_root, task_for_condition
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -40,6 +40,13 @@ def load_env(path=ROOT / ".env"):
 
 def load_tasks(selector: str) -> list[dict]:
     tasks = [t for t in load_all() if t.get("status") == "verified"]
+    if selector == "public":
+        return [t for t in tasks if t.get("split") != "heldout"]
+    if selector == "heldout":
+        tasks = [t for t in tasks if t.get("split") == "heldout"]
+        if not tasks:
+            sys.exit("no held-out tasks: set GROUNDHOG_PRIVATE")
+        return tasks
     if selector != "all":
         wanted = set(selector.split(","))
         tasks = [t for t in tasks if t["id"] in wanted]
@@ -47,6 +54,16 @@ def load_tasks(selector: str) -> list[dict]:
         if missing:
             sys.exit(f"unknown or unverified tasks: {sorted(missing)}")
     return tasks
+
+
+def heldout_ok(tasks, out: Path):
+    """Held-out traces contain the held-out questions, so they may only be
+    written under $GROUNDHOG_PRIVATE, never into the repo."""
+    if not any(t.get("split") == "heldout" for t in tasks):
+        return
+    pr = private_root()
+    if pr is None or not out.resolve().is_relative_to(pr.resolve()):
+        sys.exit(f"refusing to write held-out traces outside $GROUNDHOG_PRIVATE: {out}")
 
 
 def git_sha() -> str:
@@ -76,7 +93,7 @@ def main(argv=None):
     load_env()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--model", required=True)
-    ap.add_argument("--tasks", default="all")
+    ap.add_argument("--tasks", default="all", help="all, public, heldout, or comma-separated task ids")
     ap.add_argument("--runs", type=int, default=1, help="repeats per task per condition (spec: 5)")
     ap.add_argument("--conditions", choices=list(WHICH), default="both",
                     help="both = clean + transient fault (v1); all adds the persistent fault")
@@ -94,6 +111,7 @@ def main(argv=None):
     if args.resume:
         out = Path(args.resume)
         run_id = out.name
+    heldout_ok(tasks, out)
     out.mkdir(parents=True, exist_ok=True)
 
     from .mcp_client import StdioMCPClient
@@ -106,6 +124,8 @@ def main(argv=None):
                 "heldout_tasks": sum(t.get("split") == "heldout" for t in tasks),
                 "corpus_hash": files_hash((ROOT / "corpus").glob("*.json")),
                 "cassettes_hash": files_hash((ROOT / "cassettes").glob("*.json")),
+                "private_corpus_hash": (files_hash((private_root() / "corpus").glob("*.json"))
+                                        if private_root() and any(t.get("split") == "heldout" for t in tasks) else None),
                 "interface_hash": files_hash([ROOT / "harness" / "tools.py", ROOT / "harness" / "prompts" / "system.md"]),
                 "pubcrawl": pubcrawl.server_info if pubcrawl else None,
                 "redacta": local.server_info if local else None,

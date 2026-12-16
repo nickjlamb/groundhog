@@ -27,6 +27,8 @@ Harness changes for v2 (see `docs/v2-spec.md`). v1 results are unchanged: re-sco
 - conflict-014 (draft): FIDELIO-DKD in the Kerendia SmPC vs the primary publication, the first real label-vs-trial conflict; replaces the dropped conflict-013.
 - `docs/templates/task-template.yaml`: blank task template (used for the held-out set).
 - Persistent faults on 32 more public tasks, verified by Nick on 15 Dec 2026 (35 in all: 19 keep the clean gold, 16 carry a gold under fault).
+- `scripts/full_v2.sh`: the v2 full run in four phases (`plan`, `public`, `heldout`, `score`). All 9 models run in parallel and resume where they stopped. Before a run it checks that v2 is frozen (corpus/FROZEN, the private corpus FROZEN file, the held-out manifest, a committed tree) and that Redacta is built. Spending caps are fixed at the first start (ledger total plus an allowance) so a resume cannot raise them. `plan` counts episodes and estimates cost without spending anything.
+- Runner: `--tasks public` and `--tasks heldout` select a split; held-out traces can only be written under `$GROUNDHOG_PRIVATE` (the runner exits otherwise); the run manifest records a hash of the private corpus when held-out tasks run.
 - Perplexity adapter: spending cap (`PERPLEXITY_BUDGET_USD`, default 200) with a ledger in `runs/perplexity_spend.json`.
 - `scripts/pilot_v2.sh`: the v2 pilot (20 public tasks x 9 models, every condition, 1 run; resumable; spending caps).
 - Claude adapter: per-call cost from published prices (checked 15 Dec 2026) recorded in each trace, and a spending cap (`ANTHROPIC_BUDGET_USD`, default 100) with a ledger in `runs/anthropic_spend.json`, as for Gemini.
