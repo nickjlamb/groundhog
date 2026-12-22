@@ -1,0 +1,3 @@
+Frozen 2026-12-22 for the v2 full run; v2 results depend on it (reproduce v2 from the v2.0.0-freeze tag).
+The held-out tasks read a private corpus as well, frozen the same day ($GROUNDHOG_PRIVATE/corpus/FROZEN).
+To change either, rebuild with scripts/build_corpus.py --unfreeze and record why here and in CHANGELOG.md.
