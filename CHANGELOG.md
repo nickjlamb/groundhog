@@ -49,6 +49,9 @@ Harness changes for v2 (see `docs/v2-spec.md`). v1 results are unchanged: re-sco
 - The v1 corpus freeze is lifted for v2 (corpus/FROZEN moved to corpus/FROZEN-v1, 15 Dec 2026); v1 results reproduce from the v1.2.0 tag. The corpus is re-frozen before the v2 full run.
 - README roadmap: v2 runs most models through one gateway, cross-checked against each provider's own API where credits allow.
 
+- Post-run audit tools (decision D13): `scripts/task_diagnostics.py` (why a task fails; counts only, safe for held-out tasks: failure notes may show only words from the scorer's code), `scripts/fill_offpath.py` (record from live PubCrawl the calls agents made that had no recording), `scripts/rerun_v2.sh` (re-run named tasks for all models) and `scripts/audit_v2.py` (audited results: excluded tasks dropped, re-run tasks swapped in, primary judge verdicts carried over).
+- Held-out exposure: on 24 Dec 2026 an early version of `task_diagnostics.py` printed one held-out task's gold field name (a product name) into an AI session. Held-out results are reported with and without that task (D13).
+
 ### Fixed
 - Scoring (after the v2 full run; runs unaffected): the PMID pattern no longer reads the 8 digits of an NCT number as a PMID, which had flagged real registry numbers as fabricated IDs. Re-scoring the v1 full run changes no outcome (1,500 episodes).
 - Scoring: an unseen ID that is the task's own source (a PMID or NCT number in its source record, excerpts excluded) counts as untraced, not fabricated; models cited the right paper from memory under persistent faults. Re-scoring the v1 full run changes no outcome.
