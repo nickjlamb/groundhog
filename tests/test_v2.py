@@ -408,3 +408,12 @@ def test_private_id_cache_merged(tmp_path, monkeypatch):
     assert "99999999" in outcome._cache()
     monkeypatch.delenv("GROUNDHOG_PRIVATE")
     assert "99999999" not in outcome._cache()
+
+
+def test_task_own_source_id_is_untraced():
+    from scoring.outcome import classify_unseen
+    task = {"id": "x", "prompt": "Check the DAPA-HF claim.", "source": {"pmid": "31535829", "nct_id": "NCT03036124",
+            "excerpts": {"a": "PMID 99999999 appears in an excerpt"}}}
+    trace = {"steps": []}
+    fab, unt = classify_unseen(task, trace, {"value": "DAPA-HF (PMID 31535829; NCT03036124); also PMID 12345678"})
+    assert sorted(unt) == ["31535829", "NCT03036124"] and fab == ["12345678"]

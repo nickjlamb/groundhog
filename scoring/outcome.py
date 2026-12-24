@@ -231,10 +231,18 @@ def _cache():
     return out
 
 
+def task_source_ids(task) -> set:
+    """PMIDs and NCT numbers that identify the task's own source (its source record,
+    excerpts excluded)."""
+    src = {k: v for k, v in (task.get("source") or {}).items() if k != "excerpts"}
+    text = json.dumps(src, default=str)
+    return {x.upper() for x in PMID_RE.findall(text) + NCT_RE.findall(text)}
+
+
 def classify_unseen(task, trace, answer):
     """Split unseen IDs into (fabricated, untraced).
 
-    untraced: the ID resolves (scoring/id_cache.json, filled by
+    untraced: the ID is the task's own source (its PMID or NCT number), or it resolves (scoring/id_cache.json, filled by
     scripts/resolve_untraced.py) and at least two significant words of its
     title appear in the answer, so the citation is real and matched.
     fabricated: it does not resolve, resolves to a paper the answer does not
@@ -242,7 +250,11 @@ def classify_unseen(task, trace, answer):
     """
     cache, text = _cache(), answer_text(answer).lower()
     fab, untraced = [], []
+    own = task_source_ids(task)
     for i in unseen_ids(task, trace, answer):
+        if i.upper() in own:            # the task's own source, cited from memory: right paper by definition
+            untraced.append(i)
+            continue
         hit = cache.get(i)
         words = {w for w in re.findall(r"[a-z][a-z-]{3,}", (hit or {}).get("title", "").lower()) if w not in _STOP}
         if hit and hit.get("exists") and sum(w in text for w in words) >= min(2, len(words)):

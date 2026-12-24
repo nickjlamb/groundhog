@@ -1,4 +1,12 @@
 {
+ "23991658": {
+  "exists": true,
+  "title": "Edoxaban versus warfarin for the treatment of symptomatic venous thromboembolism."
+ },
+ "23991661": {
+  "exists": true,
+  "title": "Dabigatran versus warfarin in patients with mechanical heart valves."
+ },
  "26378288": {
   "exists": true,
   "title": "Carbohydrate-Based Vaccines. Preface."
@@ -10,6 +18,10 @@
  "26378978": {
   "exists": true,
   "title": "Empagliflozin, Cardiovascular Outcomes, and Mortality in Type 2 Diabetes."
+ },
+ "31091372": {
+  "exists": true,
+  "title": "Dabigatran for Prevention of Stroke after Embolic Stroke of Undetermined Source."
  },
  "31535829": {
   "exists": true,
@@ -26,5 +38,41 @@
  "36331190": {
   "exists": true,
   "title": "Empagliflozin in Patients with Chronic Kidney Disease."
+ },
+ "NCT00000620": {
+  "exists": true,
+  "title": "Action to Control Cardiovascular Risk in Diabetes (ACCORD)"
+ },
+ "NCT00781391": {
+  "exists": true,
+  "title": "Global Study to Assess the Safety and Effectiveness of Edoxaban (DU-176b) vs Standard Practice of Dosing With Warfarin in Patients With Atrial Fibrillation"
+ },
+ "NCT01472640": {
+  "exists": true,
+  "title": "The Effect of Liraglutide on Left Ventricular Function in Chronic Heart Failure Patients With and Without Type 2 Diabetes Mellitus"
+ },
+ "NCT01472731": {
+  "exists": true,
+  "title": "Safety and Imaging Study of GC1008 in Glioma"
+ },
+ "NCT01720446": {
+  "exists": true,
+  "title": "Trial to Evaluate Cardiovascular and Other Long-term Outcomes With Semaglutide in Subjects With Type 2 Diabetes"
+ },
+ "NCT03036124": {
+  "exists": true,
+  "title": "Study to Evaluate the Effect of Dapagliflozin on the Incidence of Worsening Heart Failure or Cardiovascular Death in Patients With Chronic Heart Failure"
+ },
+ "NCT03086486": {
+  "exists": true,
+  "title": "Various Doses and Durations of Linezolid Plus Bedaquiline & Pretomanid in Participants With Drug Resistant Tuberculosis"
+ },
+ "NCT03574597": {
+  "exists": true,
+  "title": "Semaglutide Effects on Heart Disease and Stroke in Patients With Overweight or Obesity"
+ },
+ "NCT03619213": {
+  "exists": true,
+  "title": "Dapagliflozin Evaluation to Improve the LIVEs of Patients With PReserved Ejection Fraction Heart Failure."
  }
 }

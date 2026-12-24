@@ -51,6 +51,7 @@ Harness changes for v2 (see `docs/v2-spec.md`). v1 results are unchanged: re-sco
 
 ### Fixed
 - Scoring (after the v2 full run; runs unaffected): the PMID pattern no longer reads the 8 digits of an NCT number as a PMID, which had flagged real registry numbers as fabricated IDs. Re-scoring the v1 full run changes no outcome (1,500 episodes).
+- Scoring: an unseen ID that is the task's own source (a PMID or NCT number in its source record, excerpts excluded) counts as untraced, not fabricated; models cited the right paper from memory under persistent faults. Re-scoring the v1 full run changes no outcome.
 - `scripts/full_v2.sh score` now runs `scripts/resolve_untraced.py` before scoring, so real IDs quoted from memory count as untraced, not fabricated. IDs from held-out answers are cached in `$GROUNDHOG_PRIVATE/id_cache.json`, never in the repo; the scorer reads both caches.
 
 ## [1.2.0] - 2026-11-09
