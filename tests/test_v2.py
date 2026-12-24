@@ -392,3 +392,19 @@ def test_claim_prompts_carry_verdict_definitions():
     assert p.startswith(t["claim-013"]["prompt"].rstrip())
     assert "Unsupported: the main result is wrong" in p and "Partially supported: the main result is stated correctly" in p
     assert agent_prompt(t["label-001"]) == t["label-001"]["prompt"].rstrip()
+
+
+def test_pmid_pattern_skips_nct_digits():
+    from scoring.outcome import PMID_RE
+    assert PMID_RE.findall("NCT01720446 and PMID 27633186") == ["27633186"]
+    assert PMID_RE.findall("PMID:31535829") == ["31535829"]
+
+
+def test_private_id_cache_merged(tmp_path, monkeypatch):
+    import json
+    from scoring import outcome
+    monkeypatch.setenv("GROUNDHOG_PRIVATE", str(tmp_path))
+    (tmp_path / "id_cache.json").write_text(json.dumps({"99999999": {"exists": True, "title": "x"}}))
+    assert "99999999" in outcome._cache()
+    monkeypatch.delenv("GROUNDHOG_PRIVATE")
+    assert "99999999" not in outcome._cache()

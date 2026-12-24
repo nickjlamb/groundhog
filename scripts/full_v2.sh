@@ -143,11 +143,13 @@ PYEOF
   score)
     set_caps
     if ls -d "$OUT"/*/ >/dev/null 2>&1; then
+      "$PY" scripts/resolve_untraced.py "$OUT"/*/ > "$OUT-resolve.log" && head -1 "$OUT-resolve.log"
       "$PY" scripts/judge_runs.py "$OUT"/*/ --out "$OUT-scores"
       "$PY" scripts/score.py "$OUT"/*/ --out "$OUT-scores" > "$OUT-scores.txt"
       echo "Public scores: $OUT-scores.txt"
     fi
     if [ -n "$PRIV" ] && ls -d "$PRIV"/runs/full_v2/*/ >/dev/null 2>&1; then
+      "$PY" scripts/resolve_untraced.py "$PRIV"/runs/full_v2/*/ > "$PRIV/runs/full_v2-resolve.log" && head -1 "$PRIV/runs/full_v2-resolve.log"
       "$PY" scripts/judge_runs.py "$PRIV"/runs/full_v2/*/ --out "$PRIV/runs/full_v2-scores"
       "$PY" scripts/score.py "$PRIV"/runs/full_v2/*/ --out "$PRIV/runs/full_v2-scores" > "$PRIV/runs/full_v2-scores.txt"
       echo "Held-out scores: \$GROUNDHOG_PRIVATE/runs/full_v2-scores.txt"

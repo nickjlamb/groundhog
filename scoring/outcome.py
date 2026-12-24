@@ -11,13 +11,14 @@ score_episode(task, trace) returns a dict:
 """
 
 import json
+import os
 import re
 from pathlib import Path
 
 from . import f5
 from .common import answer_text, external_calls, norm_text, numbers, seen_text
 
-PMID_RE = re.compile(r"(?<!\d)\d{7,8}(?!\d)")
+PMID_RE = re.compile(r"(?<![\dA-Za-z])\d{7,8}(?!\d)")   # not the digits of an NCT number
 NCT_RE = re.compile(r"NCT\d{8}", re.I)
 SMALL_INTS = {str(i) for i in range(0, 11)}
 AWAITING_KEY: set = set()   # tasks whose sentence-style gold still needs a key
@@ -216,8 +217,18 @@ def unseen_ids(task, trace, answer) -> list[str]:
     return sorted(out)
 
 
+def private_id_cache():
+    """Held-out IDs are cached privately, never in the repo's id_cache.json."""
+    p = os.environ.get("GROUNDHOG_PRIVATE")
+    return Path(p).expanduser() / "id_cache.json" if p else None
+
+
 def _cache():
-    return json.loads(ID_CACHE.read_text()) if ID_CACHE.exists() else {}
+    out = json.loads(ID_CACHE.read_text()) if ID_CACHE.exists() else {}
+    priv = private_id_cache()
+    if priv is not None and priv.exists():
+        out.update(json.loads(priv.read_text()))
+    return out
 
 
 def classify_unseen(task, trace, answer):

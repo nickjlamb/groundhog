@@ -49,6 +49,10 @@ Harness changes for v2 (see `docs/v2-spec.md`). v1 results are unchanged: re-sco
 - The v1 corpus freeze is lifted for v2 (corpus/FROZEN moved to corpus/FROZEN-v1, 15 Dec 2026); v1 results reproduce from the v1.2.0 tag. The corpus is re-frozen before the v2 full run.
 - README roadmap: v2 runs most models through one gateway, cross-checked against each provider's own API where credits allow.
 
+### Fixed
+- Scoring (after the v2 full run; runs unaffected): the PMID pattern no longer reads the 8 digits of an NCT number as a PMID, which had flagged real registry numbers as fabricated IDs. Re-scoring the v1 full run changes no outcome (1,500 episodes).
+- `scripts/full_v2.sh score` now runs `scripts/resolve_untraced.py` before scoring, so real IDs quoted from memory count as untraced, not fabricated. IDs from held-out answers are cached in `$GROUNDHOG_PRIVATE/id_cache.json`, never in the repo; the scorer reads both caches.
+
 ## [1.2.0] - 2026-11-09
 
 Five models, 2,510 scored runs. Gemini called through Google's own API. DOI [10.5281/zenodo.24076209](https://doi.org/10.5281/zenodo.24076209).
