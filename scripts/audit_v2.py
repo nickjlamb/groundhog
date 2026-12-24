@@ -70,7 +70,9 @@ def main():
     # Judge verdicts carry over for kept primary episodes only.
     prim_cache = Path(str(runs) + "-scores") / "judge_cache.jsonl"
     kept = 0
-    with open(out / "judge_cache.jsonl", "w") as fh:
+    done = out / "judge_cache.jsonl"
+    earlier = [l for l in open(done)] if done.exists() else []     # verdicts from an interrupted earlier pass
+    with open(done, "w") as fh:
         if prim_cache.exists():
             for line in open(prim_cache):
                 key = json.loads(line)["key"]
@@ -78,6 +80,16 @@ def main():
                 if task not in excl and task not in again:
                     fh.write(line)
                     kept += 1
+        for line in earlier:
+            task = json.loads(line)["key"].split("/", 1)[1].split("__")[0]
+            if task in again and task not in excl:
+                fh.write(line)
+    # Judge re-run episodes under the full run's spending caps, not the adapters' defaults.
+    caps = ROOT / "runs" / "full_v2" / "caps.json"
+    if caps.exists():
+        c = json.loads(caps.read_text())
+        os.environ.setdefault("PERPLEXITY_BUDGET_USD", str(c["perplexity"]))
+        os.environ.setdefault("ANTHROPIC_BUDGET_USD", str(c["anthropic"]))
     dirs = [str(p) for p in sorted(merged.iterdir()) if p.is_dir()]
     print("episodes per model: " + ", ".join(f"{k.split('_', 1)[-1]} {v}" for k, v in counts.items()))
     print(f"judge verdicts carried over: {kept}")
